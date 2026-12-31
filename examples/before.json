@@ -1,0 +1,8 @@
+{
+  "plan": [
+    {"task":"J01.load","machine":"Arm A","start":0,"end":4},
+    {"task":"J02.load","machine":"Arm B","start":0,"end":5},
+    {"task":"J01.move","machine":"Arm A","start":4,"end":6},
+    {"task":"J02.move","machine":"Arm B","start":6,"end":9}
+  ]
+}

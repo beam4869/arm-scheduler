@@ -1,0 +1,8 @@
+{
+  "tasks": [
+    {"id":"J01.load","job":"J01","machines":["Arm A"],"duration":4},
+    {"id":"J02.load","job":"J02","machines":["Arm B"],"duration":5},
+    {"id":"J01.move","job":"J01","machines":["Arm A","Arm B"],"duration":2,"after":["J01.load"],"zone":"Aisle","deadline":8},
+    {"id":"J02.move","job":"J02","machines":["Arm B"],"duration":3,"after":["J02.load"],"zone":"Aisle","release":6}
+  ]
+}

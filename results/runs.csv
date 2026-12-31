@@ -1,0 +1,769 @@
+case,size,seed,event,tasks,method,status,valid,ms,span_s,remaining_s,bound_s,gap_pct,errors,eligible,changed,swaps,change_pct,shift_s
+03-000-base,3,0,base,12,Sequential,FEASIBLE,True,0.088364,52,52,,,,,,,,
+03-000-base,3,0,base,12,Greedy,FEASIBLE,True,0.180604,27,27,,,,,,,,
+03-000-base,3,0,base,12,MILP,OPTIMAL,True,9.694426,27,27,27.0,0,,,,,,
+03-000-base,3,0,base,12,CP-SAT,OPTIMAL,True,4.15563,27,27,27.0,0,,,,,,
+03-000-delay,3,0,delay,12,Sequential,REJECTED,False,0.143365,,,,,"J02.move: waited 7s after J02.cut, limit 5s | J03.move: waited 8s after J03.cut, limit 5s",,,,,
+03-000-delay,3,0,delay,12,Greedy,FEASIBLE,True,1.438696,28,15,,,,4,2,0,50.0,1.0
+03-000-delay,3,0,delay,12,MILP,OPTIMAL,True,10.731589,28,15,28.0,0,,4,3,0,75.0,1.25
+03-000-delay,3,0,delay,12,CP-SAT,OPTIMAL,True,4.617549,28,15,28.0,0,,4,3,2,75.0,1.0
+03-000-outage,3,0,outage,12,Sequential,REJECTED,False,0.08488,,,,,"J02.move: waited 6s after J02.cut, limit 5s | J03.move: waited 10s after J03.cut, limit 5s",,,,,
+03-000-outage,3,0,outage,12,Greedy,FEASIBLE,True,0.096364,27,13,,,,4,2,2,50.0,0.0
+03-000-outage,3,0,outage,12,MILP,OPTIMAL,True,6.394337,27,13,27.0,0,,4,2,2,50.0,0.0
+03-000-outage,3,0,outage,12,CP-SAT,OPTIMAL,True,2.829021,27,13,27.0,0,,4,2,2,50.0,0.0
+03-000-rush,3,0,rush,16,Sequential,REJECTED,False,0.091487,,,,,"R01.check: deadline 39s missed by 13s | J03.move: waited 8s after J03.cut, limit 5s",,,,,
+03-000-rush,3,0,rush,16,Greedy,FEASIBLE,True,0.135011,32,19,,,,4,1,1,25.0,0.0
+03-000-rush,3,0,rush,16,MILP,OPTIMAL,True,10.204212,32,19,32.0,0,,4,0,0,0.0,0.0
+03-000-rush,3,0,rush,16,CP-SAT,OPTIMAL,True,6.17515,32,19,32.0,0,,4,2,2,50.0,0.0
+03-001-base,3,1,base,12,Sequential,FEASIBLE,True,0.114125,55,55,,,,,,,,
+03-001-base,3,1,base,12,Greedy,FEASIBLE,True,0.121526,27,27,,,,,,,,
+03-001-base,3,1,base,12,MILP,OPTIMAL,True,26.904935,27,27,27.0,0,,,,,,
+03-001-base,3,1,base,12,CP-SAT,OPTIMAL,True,5.971947,27,27,27.0,0,,,,,,
+03-001-delay,3,1,delay,12,Sequential,REJECTED,False,0.083105,,,,,"J02.move: waited 5s after J02.cut, limit 4s | J03.move: waited 19s after J03.cut, limit 5s",,,,,
+03-001-delay,3,1,delay,12,Greedy,FEASIBLE,True,0.091284,31,19,,,,5,4,0,80.0,3.8
+03-001-delay,3,1,delay,12,MILP,OPTIMAL,True,7.839064,31,19,31.0,0,,5,5,0,100.0,4.4
+03-001-delay,3,1,delay,12,CP-SAT,OPTIMAL,True,4.45755,31,19,31.0,0,,5,4,0,80.0,3.8
+03-001-outage,3,1,outage,12,Sequential,REJECTED,False,0.18938,,,,,"J01.move: waited 12s after J01.cut, limit 9s | J02.move: waited 14s after J02.cut, limit 4s",,,,,
+03-001-outage,3,1,outage,12,Greedy,REJECTED,False,0.136827,,,,,"J01.move: waited 12s after J01.cut, limit 9s | J02.move: waited 9s after J02.cut, limit 4s",,,,,
+03-001-outage,3,1,outage,12,MILP,INFEASIBLE,False,10.280367,,,,,,,,,,
+03-001-outage,3,1,outage,12,CP-SAT,INFEASIBLE,False,4.984904,,,,,,,,,,
+03-001-rush,3,1,rush,16,Sequential,REJECTED,False,0.110008,,,,,"R01.check: deadline 35s missed by 21s | J02.move: waited 6s after J02.cut, limit 4s | J03.move: waited 13s after J03.cut, limit 5s",,,,,
+03-001-rush,3,1,rush,16,Greedy,FEASIBLE,True,0.354134,31,19,,,,5,0,0,0.0,0.0
+03-001-rush,3,1,rush,16,MILP,OPTIMAL,True,7.4755,31,19,31.0,0,,5,1,0,20.0,0.2
+03-001-rush,3,1,rush,16,CP-SAT,OPTIMAL,True,3.915746,31,19,31.0,0,,5,1,1,20.0,0.0
+03-002-base,3,2,base,12,Sequential,FEASIBLE,True,0.079217,54,54,,,,,,,,
+03-002-base,3,2,base,12,Greedy,FEASIBLE,True,0.402335,27,27,,,,,,,,
+03-002-base,3,2,base,12,MILP,OPTIMAL,True,14.660036,27,27,27.0,0,,,,,,
+03-002-base,3,2,base,12,CP-SAT,OPTIMAL,True,5.53768,27,27,27.0,0,,,,,,
+03-002-delay,3,2,delay,12,Sequential,REJECTED,False,0.086767,,,,,"J02.move: waited 27s after J02.cut, limit 4s | J03.move: waited 20s after J03.cut, limit 4s",,,,,
+03-002-delay,3,2,delay,12,Greedy,FEASIBLE,True,0.085474,40,32,,,,7,7,0,100.0,10.714285714285714
+03-002-delay,3,2,delay,12,MILP,OPTIMAL,True,6.437658,40,32,40.0,0,,7,7,2,100.0,10.571428571428571
+03-002-delay,3,2,delay,12,CP-SAT,OPTIMAL,True,3.043196,40,32,40.0,0,,7,7,0,100.0,10.714285714285714
+03-002-outage,3,2,outage,12,Sequential,REJECTED,False,0.093989,,,,,"J01.move: waited 11s after J01.cut, limit 9s | J02.move: waited 25s after J02.cut, limit 4s | J03.move: waited 31s after J03.cut, limit 4s",,,,,
+03-002-outage,3,2,outage,12,Greedy,FEASIBLE,True,0.107694,27,14,,,,7,3,3,42.857142857142854,0.0
+03-002-outage,3,2,outage,12,MILP,OPTIMAL,True,8.645881,27,14,27.0,0,,7,3,3,42.857142857142854,0.0
+03-002-outage,3,2,outage,12,CP-SAT,OPTIMAL,True,4.53017,27,14,27.0,0,,7,5,3,71.42857142857143,2.2857142857142856
+03-002-rush,3,2,rush,16,Sequential,REJECTED,False,0.160327,,,,,"R01.check: deadline 30s missed by 32s | J02.move: waited 14s after J02.cut, limit 4s | J03.move: waited 20s after J03.cut, limit 4s",,,,,
+03-002-rush,3,2,rush,16,Greedy,FEASIBLE,True,0.310981,31,23,,,,7,2,0,28.571428571428573,1.0
+03-002-rush,3,2,rush,16,MILP,OPTIMAL,True,13.08577,31,23,31.0,0,,7,4,1,57.142857142857146,1.4285714285714286
+03-002-rush,3,2,rush,16,CP-SAT,OPTIMAL,True,6.140315,31,23,31.0,0,,7,7,3,100.0,3.7142857142857144
+03-003-base,3,3,base,12,Sequential,FEASIBLE,True,0.103811,53,53,,,,,,,,
+03-003-base,3,3,base,12,Greedy,FEASIBLE,True,0.31181,25,25,,,,,,,,
+03-003-base,3,3,base,12,MILP,OPTIMAL,True,10.941296,25,25,25.0,0,,,,,,
+03-003-base,3,3,base,12,CP-SAT,OPTIMAL,True,4.20514,25,25,25.0,0,,,,,,
+03-003-delay,3,3,delay,12,Sequential,REJECTED,False,0.074729,,,,,"J02.move: waited 7s after J02.cut, limit 5s",,,,,
+03-003-delay,3,3,delay,12,Greedy,FEASIBLE,True,0.114998,28,22,,,,7,7,0,100.0,2.7142857142857144
+03-003-delay,3,3,delay,12,MILP,OPTIMAL,True,7.94293,28,22,28.0,0,,7,7,0,100.0,3.0
+03-003-delay,3,3,delay,12,CP-SAT,OPTIMAL,True,2.747713,28,22,28.0,0,,7,7,1,100.0,2.7142857142857144
+03-003-outage,3,3,outage,12,Sequential,REJECTED,False,0.094054,,,,,"J02.move: waited 9s after J02.cut, limit 5s",,,,,
+03-003-outage,3,3,outage,12,Greedy,REJECTED,False,0.189823,,,,,"J01.move: waited 7s after J01.cut, limit 6s",,,,,
+03-003-outage,3,3,outage,12,MILP,OPTIMAL,True,9.66263,30,19,30.0,0,,7,7,1,100.0,5.0
+03-003-outage,3,3,outage,12,CP-SAT,OPTIMAL,True,4.018237,30,19,30.0,0,,7,6,1,85.71428571428571,4.428571428571429
+03-003-rush,3,3,rush,16,Sequential,REJECTED,False,0.106061,,,,,"R01.check: deadline 36s missed by 26s | J02.move: waited 7s after J02.cut, limit 5s",,,,,
+03-003-rush,3,3,rush,16,Greedy,FEASIBLE,True,0.150194,32,24,,,,7,0,0,0.0,0.0
+03-003-rush,3,3,rush,16,MILP,OPTIMAL,True,11.328395,32,24,32.0,0,,7,1,0,14.285714285714286,1.0
+03-003-rush,3,3,rush,16,CP-SAT,OPTIMAL,True,3.400478,32,24,32.0,0,,7,4,1,57.142857142857146,0.42857142857142855
+03-004-base,3,4,base,12,Sequential,FEASIBLE,True,0.092966,52,52,,,,,,,,
+03-004-base,3,4,base,12,Greedy,FEASIBLE,True,0.155968,27,27,,,,,,,,
+03-004-base,3,4,base,12,MILP,OPTIMAL,True,13.481483,27,27,27.0,0,,,,,,
+03-004-base,3,4,base,12,CP-SAT,OPTIMAL,True,5.415005,27,27,27.0,0,,,,,,
+03-004-delay,3,4,delay,12,Sequential,FEASIBLE,True,0.079391,37,21,,,,3,3,0,100.0,10.333333333333334
+03-004-delay,3,4,delay,12,Greedy,FEASIBLE,True,0.061448,34,18,,,,3,2,0,66.66666666666667,4.666666666666667
+03-004-delay,3,4,delay,12,MILP,OPTIMAL,True,8.202312,34,18,34.0,0,,3,3,0,100.0,8.666666666666666
+03-004-delay,3,4,delay,12,CP-SAT,OPTIMAL,True,2.036692,34,18,34.0,0,,3,2,0,66.66666666666667,4.666666666666667
+03-004-outage,3,4,outage,12,Sequential,REJECTED,False,0.084325,,,,,"J01.move: waited 13s after J01.cut, limit 4s | J03.move: waited 13s after J03.cut, limit 6s",,,,,
+03-004-outage,3,4,outage,12,Greedy,FEASIBLE,True,0.074698,27,14,,,,5,2,2,40.0,0.0
+03-004-outage,3,4,outage,12,MILP,OPTIMAL,True,6.099692,27,14,27.0,0,,5,3,2,60.0,0.2
+03-004-outage,3,4,outage,12,CP-SAT,OPTIMAL,True,2.422197,27,14,27.0,0,,5,2,2,40.0,0.0
+03-004-rush,3,4,rush,16,Sequential,REJECTED,False,0.099266,,,,,R01.check: deadline 38s missed by 12s,,,,,
+03-004-rush,3,4,rush,16,Greedy,FEASIBLE,True,0.097114,34,20,,,,3,0,0,0.0,0.0
+03-004-rush,3,4,rush,16,MILP,OPTIMAL,True,7.137209,34,20,34.0,0,,3,1,0,33.333333333333336,1.6666666666666667
+03-004-rush,3,4,rush,16,CP-SAT,OPTIMAL,True,6.780811,34,20,34.0,0,,3,1,1,33.333333333333336,0.0
+03-005-base,3,5,base,12,Sequential,FEASIBLE,True,0.093486,53,53,,,,,,,,
+03-005-base,3,5,base,12,Greedy,FEASIBLE,True,0.148615,27,27,,,,,,,,
+03-005-base,3,5,base,12,MILP,OPTIMAL,True,13.589659,27,27,27.0,0,,,,,,
+03-005-base,3,5,base,12,CP-SAT,OPTIMAL,True,5.867783,27,27,27.0,0,,,,,,
+03-005-delay,3,5,delay,12,Sequential,REJECTED,False,0.776717,,,,,"J01.move: waited 13s after J01.cut, limit 4s",,,,,
+03-005-delay,3,5,delay,12,Greedy,FEASIBLE,True,0.109946,31,23,,,,7,2,0,28.571428571428573,2.7142857142857144
+03-005-delay,3,5,delay,12,MILP,OPTIMAL,True,11.561598,31,23,31.0,0,,7,3,1,42.857142857142854,3.5714285714285716
+03-005-delay,3,5,delay,12,CP-SAT,OPTIMAL,True,5.129724,31,23,31.0,0,,7,3,2,42.857142857142854,2.7142857142857144
+03-005-outage,3,5,outage,12,Sequential,REJECTED,False,0.087435,,,,,"J01.move: waited 20s after J01.cut, limit 4s | J02.move: waited 26s after J02.cut, limit 8s",,,,,
+03-005-outage,3,5,outage,12,Greedy,FEASIBLE,True,0.140335,27,15,,,,7,3,3,42.857142857142854,0.0
+03-005-outage,3,5,outage,12,MILP,OPTIMAL,True,6.904988,27,15,27.0,0,,7,3,3,42.857142857142854,0.0
+03-005-outage,3,5,outage,12,CP-SAT,OPTIMAL,True,3.019552,27,15,27.0,0,,7,3,3,42.857142857142854,0.0
+03-005-rush,3,5,rush,16,Sequential,REJECTED,False,0.112829,,,,,R01.check: deadline 33s missed by 25s,,,,,
+03-005-rush,3,5,rush,16,Greedy,FEASIBLE,True,0.334887,32,20,,,,7,2,2,28.571428571428573,0.0
+03-005-rush,3,5,rush,16,MILP,OPTIMAL,True,17.833608,32,20,32.0,0,,7,5,1,71.42857142857143,1.8571428571428572
+03-005-rush,3,5,rush,16,CP-SAT,OPTIMAL,True,4.746262,32,20,32.0,0,,7,3,3,42.857142857142854,0.0
+03-006-base,3,6,base,12,Sequential,FEASIBLE,True,0.082068,46,46,,,,,,,,
+03-006-base,3,6,base,12,Greedy,FEASIBLE,True,0.153845,26,26,,,,,,,,
+03-006-base,3,6,base,12,MILP,OPTIMAL,True,9.941638,26,26,26.0,0,,,,,,
+03-006-base,3,6,base,12,CP-SAT,OPTIMAL,True,3.917156,26,26,26.0,0,,,,,,
+03-006-delay,3,6,delay,12,Sequential,REJECTED,False,0.120293,,,,,"J02.move: waited 8s after J02.cut, limit 7s",,,,,
+03-006-delay,3,6,delay,12,Greedy,FEASIBLE,True,0.136017,26,16,,,,7,1,0,14.285714285714286,0.5714285714285714
+03-006-delay,3,6,delay,12,MILP,OPTIMAL,True,8.058007,26,16,26.0,0,,7,1,1,14.285714285714286,0.5714285714285714
+03-006-delay,3,6,delay,12,CP-SAT,OPTIMAL,True,4.244987,26,16,26.0,0,,7,5,3,71.42857142857143,1.5714285714285714
+03-006-outage,3,6,outage,12,Sequential,REJECTED,False,0.071459,,,,,"J01.move: waited 6s after J01.cut, limit 5s | J02.move: waited 12s after J02.cut, limit 7s",,,,,
+03-006-outage,3,6,outage,12,Greedy,FEASIBLE,True,0.139393,26,15,,,,7,3,3,42.857142857142854,0.0
+03-006-outage,3,6,outage,12,MILP,OPTIMAL,True,10.117029,26,15,26.0,0,,7,4,1,57.142857142857146,1.1428571428571428
+03-006-outage,3,6,outage,12,CP-SAT,OPTIMAL,True,2.730355,26,15,26.0,0,,7,3,3,42.857142857142854,0.0
+03-006-rush,3,6,rush,16,Sequential,REJECTED,False,0.087594,,,,,"R01.check: deadline 38s missed by 13s | J02.move: waited 8s after J02.cut, limit 7s | J03.move: waited 10s after J03.cut, limit 5s",,,,,
+03-006-rush,3,6,rush,16,Greedy,FEASIBLE,True,0.150053,31,19,,,,5,0,0,0.0,0.0
+03-006-rush,3,6,rush,16,MILP,OPTIMAL,True,13.909213,31,19,31.0,0,,5,3,1,60.0,1.4
+03-006-rush,3,6,rush,16,CP-SAT,OPTIMAL,True,7.032891,31,19,31.0,0,,5,2,2,40.0,0.0
+03-007-base,3,7,base,12,Sequential,FEASIBLE,True,0.093136,54,54,,,,,,,,
+03-007-base,3,7,base,12,Greedy,FEASIBLE,True,0.162269,27,27,,,,,,,,
+03-007-base,3,7,base,12,MILP,OPTIMAL,True,17.547518,27,27,27.0,0,,,,,,
+03-007-base,3,7,base,12,CP-SAT,OPTIMAL,True,8.279937,27,27,27.0,0,,,,,,
+03-007-delay,3,7,delay,12,Sequential,REJECTED,False,0.076966,,,,,"J01.move: waited 11s after J01.cut, limit 8s | J02.move: waited 9s after J02.cut, limit 6s",,,,,
+03-007-delay,3,7,delay,12,Greedy,FEASIBLE,True,0.107469,27,17,,,,7,1,0,14.285714285714286,1.0
+03-007-delay,3,7,delay,12,MILP,OPTIMAL,True,11.216436,27,17,27.0,0,,7,1,1,14.285714285714286,1.0
+03-007-delay,3,7,delay,12,CP-SAT,OPTIMAL,True,6.552115,27,17,27.0,0,,7,3,3,42.857142857142854,1.0
+03-007-outage,3,7,outage,12,Sequential,REJECTED,False,0.110497,,,,,"J01.move: waited 12s after J01.cut, limit 8s | J02.move: waited 17s after J02.cut, limit 6s",,,,,
+03-007-outage,3,7,outage,12,Greedy,FEASIBLE,True,0.114702,27,17,,,,7,3,3,42.857142857142854,0.0
+03-007-outage,3,7,outage,12,MILP,OPTIMAL,True,12.861781,27,17,27.0,0,,7,3,3,42.857142857142854,0.7142857142857143
+03-007-outage,3,7,outage,12,CP-SAT,OPTIMAL,True,4.088892,27,17,27.0,0,,7,3,3,42.857142857142854,0.0
+03-007-rush,3,7,rush,16,Sequential,REJECTED,False,2.266006,,,,,"R01.check: deadline 28s missed by 20s | J02.move: waited 8s after J02.cut, limit 6s | J03.move: waited 11s after J03.cut, limit 8s",,,,,
+03-007-rush,3,7,rush,16,Greedy,FEASIBLE,True,0.151103,29,18,,,,5,1,0,20.0,0.4
+03-007-rush,3,7,rush,16,MILP,OPTIMAL,True,11.005085,29,18,29.0,0,,5,2,0,40.0,1.4
+03-007-rush,3,7,rush,16,CP-SAT,OPTIMAL,True,4.073828,29,18,29.0,0,,5,3,2,60.0,0.4
+03-008-base,3,8,base,12,Sequential,FEASIBLE,True,0.208522,48,48,,,,,,,,
+03-008-base,3,8,base,12,Greedy,FEASIBLE,True,0.226485,23,23,,,,,,,,
+03-008-base,3,8,base,12,MILP,OPTIMAL,True,8.442588,23,23,23.0,0,,,,,,
+03-008-base,3,8,base,12,CP-SAT,OPTIMAL,True,3.149532,23,23,23.0,0,,,,,,
+03-008-delay,3,8,delay,12,Sequential,REJECTED,False,0.082836,,,,,"J02.move: waited 15s after J02.cut, limit 8s",,,,,
+03-008-delay,3,8,delay,12,Greedy,FEASIBLE,True,0.06617,36,23,,,,4,2,0,50.0,6.5
+03-008-delay,3,8,delay,12,MILP,OPTIMAL,True,10.08657,36,23,36.0,0,,4,3,0,75.0,9.75
+03-008-delay,3,8,delay,12,CP-SAT,OPTIMAL,True,3.621776,36,23,36.0,0,,4,2,0,50.0,6.5
+03-008-outage,3,8,outage,12,Sequential,REJECTED,False,0.300493,,,,,"J02.move: waited 20s after J02.cut, limit 8s | J03.move: waited 23s after J03.cut, limit 8s",,,,,
+03-008-outage,3,8,outage,12,Greedy,REJECTED,False,0.091539,,,,,"J02.move: waited 20s after J02.cut, limit 8s",,,,,
+03-008-outage,3,8,outage,12,MILP,INFEASIBLE,False,19.046557,,,,,,,,,,
+03-008-outage,3,8,outage,12,CP-SAT,INFEASIBLE,False,2.32734,,,,,,,,,,
+03-008-rush,3,8,rush,16,Sequential,REJECTED,False,0.07799,,,,,R01.check: deadline 31s missed by 14s,,,,,
+03-008-rush,3,8,rush,16,Greedy,FEASIBLE,True,0.129853,29,17,,,,4,0,0,0.0,0.0
+03-008-rush,3,8,rush,16,MILP,OPTIMAL,True,7.181878,29,17,29.0,0,,4,1,1,25.0,0.0
+03-008-rush,3,8,rush,16,CP-SAT,OPTIMAL,True,2.937854,29,17,29.0,0,,4,4,1,100.0,1.0
+03-009-base,3,9,base,12,Sequential,FEASIBLE,True,0.119408,50,50,,,,,,,,
+03-009-base,3,9,base,12,Greedy,FEASIBLE,True,0.171488,28,28,,,,,,,,
+03-009-base,3,9,base,12,MILP,OPTIMAL,True,16.26187,27,27,27.0,0,,,,,,
+03-009-base,3,9,base,12,CP-SAT,OPTIMAL,True,7.222582,27,27,27.0,0,,,,,,
+03-009-delay,3,9,delay,12,Sequential,REJECTED,False,0.087868,,,,,"J03.move: waited 12s after J03.cut, limit 5s",,,,,
+03-009-delay,3,9,delay,12,Greedy,FEASIBLE,True,0.071735,28,15,,,,5,0,0,0.0,0.0
+03-009-delay,3,9,delay,12,MILP,OPTIMAL,True,7.376526,28,15,28.0,0,,5,1,0,20.0,0.8
+03-009-delay,3,9,delay,12,CP-SAT,OPTIMAL,True,2.641224,28,15,28.0,0,,5,2,2,40.0,0.0
+03-009-outage,3,9,outage,12,Sequential,FEASIBLE,True,0.124962,41,29,,,,7,7,0,100.0,9.428571428571429
+03-009-outage,3,9,outage,12,Greedy,FEASIBLE,True,0.114854,28,16,,,,7,2,2,28.571428571428573,0.0
+03-009-outage,3,9,outage,12,MILP,OPTIMAL,True,18.360828,27,15,27.0,0,,7,6,2,85.71428571428571,2.5714285714285716
+03-009-outage,3,9,outage,12,CP-SAT,OPTIMAL,True,3.607353,27,15,27.0,0,,7,5,3,71.42857142857143,1.8571428571428572
+03-009-rush,3,9,rush,16,Sequential,REJECTED,False,0.082935,,,,,R01.check: deadline 34s missed by 22s,,,,,
+03-009-rush,3,9,rush,16,Greedy,FEASIBLE,True,0.155525,32,20,,,,7,1,1,14.285714285714286,0.0
+03-009-rush,3,9,rush,16,MILP,OPTIMAL,True,9.572102,31,19,31.0,0,,7,5,1,71.42857142857143,2.2857142857142856
+03-009-rush,3,9,rush,16,CP-SAT,OPTIMAL,True,3.206832,31,19,31.0,0,,7,5,3,71.42857142857143,1.8571428571428572
+03-010-base,3,10,base,12,Sequential,FEASIBLE,True,0.074906,51,51,,,,,,,,
+03-010-base,3,10,base,12,Greedy,FEASIBLE,True,0.149153,26,26,,,,,,,,
+03-010-base,3,10,base,12,MILP,OPTIMAL,True,8.841775,26,26,26.0,0,,,,,,
+03-010-base,3,10,base,12,CP-SAT,OPTIMAL,True,3.185677,26,26,26.0,0,,,,,,
+03-010-delay,3,10,delay,12,Sequential,FEASIBLE,True,0.052144,33,18,,,,2,2,0,100.0,7.0
+03-010-delay,3,10,delay,12,Greedy,FEASIBLE,True,0.074343,33,18,,,,2,2,0,100.0,7.0
+03-010-delay,3,10,delay,12,MILP,OPTIMAL,True,8.243655,33,18,33.0,0,,2,2,0,100.0,7.0
+03-010-delay,3,10,delay,12,CP-SAT,OPTIMAL,True,2.942519,33,18,33.0,0,,2,2,0,100.0,7.0
+03-010-outage,3,10,outage,12,Sequential,REJECTED,False,0.126896,,,,,"J01.move: waited 13s after J01.cut, limit 4s | J03.move: waited 13s after J03.cut, limit 9s",,,,,
+03-010-outage,3,10,outage,12,Greedy,FEASIBLE,True,0.095161,26,15,,,,5,1,1,20.0,0.0
+03-010-outage,3,10,outage,12,MILP,OPTIMAL,True,6.394773,26,15,26.0,0,,5,1,1,20.0,0.0
+03-010-outage,3,10,outage,12,CP-SAT,OPTIMAL,True,2.498783,26,15,26.0,0,,5,1,1,20.0,0.0
+03-010-rush,3,10,rush,16,Sequential,REJECTED,False,0.10032,,,,,R01.check: deadline 33s missed by 14s,,,,,
+03-010-rush,3,10,rush,16,Greedy,FEASIBLE,True,0.117375,29,17,,,,3,0,0,0.0,0.0
+03-010-rush,3,10,rush,16,MILP,OPTIMAL,True,8.06443,29,17,29.0,0,,3,1,0,33.333333333333336,1.3333333333333333
+03-010-rush,3,10,rush,16,CP-SAT,OPTIMAL,True,2.64963,29,17,29.0,0,,3,0,0,0.0,0.0
+03-011-base,3,11,base,12,Sequential,FEASIBLE,True,0.096014,57,57,,,,,,,,
+03-011-base,3,11,base,12,Greedy,FEASIBLE,True,0.214631,30,30,,,,,,,,
+03-011-base,3,11,base,12,MILP,OPTIMAL,True,21.094782,30,30,30.0,0,,,,,,
+03-011-base,3,11,base,12,CP-SAT,OPTIMAL,True,5.088774,30,30,30.0,0,,,,,,
+03-011-delay,3,11,delay,12,Sequential,REJECTED,False,0.093313,,,,,"J03.move: waited 27s after J03.cut, limit 8s",,,,,
+03-011-delay,3,11,delay,12,Greedy,FEASIBLE,True,0.115183,39,25,,,,5,2,0,40.0,3.8
+03-011-delay,3,11,delay,12,MILP,OPTIMAL,True,10.342634,39,25,39.0,0,,5,3,0,60.0,4.0
+03-011-delay,3,11,delay,12,CP-SAT,OPTIMAL,True,3.610881,39,25,39.0,0,,5,2,0,40.0,3.8
+03-011-outage,3,11,outage,12,Sequential,REJECTED,False,0.110206,,,,,"J01.move: waited 20s after J01.cut, limit 7s | J02.move: waited 22s after J02.cut, limit 6s",,,,,
+03-011-outage,3,11,outage,12,Greedy,FEASIBLE,True,0.110204,30,18,,,,7,3,3,42.857142857142854,0.0
+03-011-outage,3,11,outage,12,MILP,OPTIMAL,True,12.081305,30,18,30.0,0,,7,4,3,57.142857142857146,0.14285714285714285
+03-011-outage,3,11,outage,12,CP-SAT,OPTIMAL,True,3.689774,30,18,30.0,0,,7,3,3,42.857142857142854,0.0
+03-011-rush,3,11,rush,16,Sequential,REJECTED,False,0.10832,,,,,"R01.check: deadline 30s missed by 35s | J02.move: waited 8s after J02.cut, limit 6s",,,,,
+03-011-rush,3,11,rush,16,Greedy,REJECTED,False,0.191525,,,,,R01.check: deadline 30s missed by 5s,,,,,
+03-011-rush,3,11,rush,16,MILP,INFEASIBLE,False,7.397659,,,,,,,,,,
+03-011-rush,3,11,rush,16,CP-SAT,INFEASIBLE,False,3.255725,,,,,,,,,,
+05-000-base,5,0,base,20,Sequential,FEASIBLE,True,0.128989,76,76,,,,,,,,
+05-000-base,5,0,base,20,Greedy,FEASIBLE,True,0.267464,34,34,,,,,,,,
+05-000-base,5,0,base,20,MILP,OPTIMAL,True,32.881644,31,31,31.0,0,,,,,,
+05-000-base,5,0,base,20,CP-SAT,OPTIMAL,True,9.269797,31,31,31.0,0,,,,,,
+05-000-delay,5,0,delay,20,Sequential,REJECTED,False,0.122729,,,,,"J04.move: waited 33s after J04.cut, limit 5s",,,,,
+05-000-delay,5,0,delay,20,Greedy,FEASIBLE,True,0.232906,34,25,,,,13,1,0,7.6923076923076925,0.23076923076923078
+05-000-delay,5,0,delay,20,MILP,OPTIMAL,True,30.509543,34,25,34.0,0,,13,8,0,61.53846153846154,3.5384615384615383
+05-000-delay,5,0,delay,20,CP-SAT,OPTIMAL,True,6.938025,34,25,34.0,0,,13,4,3,30.76923076923077,0.23076923076923078
+05-000-outage,5,0,outage,20,Sequential,REJECTED,False,0.132924,,,,,"J04.move: waited 38s after J04.cut, limit 5s",,,,,
+05-000-outage,5,0,outage,20,Greedy,REJECTED,False,0.330553,,,,,"J04.move: waited 8s after J04.cut, limit 5s",,,,,
+05-000-outage,5,0,outage,20,MILP,OPTIMAL,True,18.912195,35,24,35.0,0,,13,13,1,100.0,3.4615384615384617
+05-000-outage,5,0,outage,20,CP-SAT,OPTIMAL,True,4.214039,35,24,35.0,0,,13,12,3,92.3076923076923,3.4615384615384617
+05-000-rush,5,0,rush,24,Sequential,REJECTED,False,0.12283,,,,,"R01.check: deadline 33s missed by 46s | J04.move: waited 33s after J04.cut, limit 5s",,,,,
+05-000-rush,5,0,rush,24,Greedy,REJECTED,False,0.307684,,,,,R01.check: deadline 33s missed by 1s,,,,,
+05-000-rush,5,0,rush,24,MILP,OPTIMAL,True,29.635557,36,26,36.0,0,,13,10,2,76.92307692307692,2.6153846153846154
+05-000-rush,5,0,rush,24,CP-SAT,OPTIMAL,True,8.731769,36,26,36.0,0,,13,12,1,92.3076923076923,4.6923076923076925
+05-001-base,5,1,base,20,Sequential,FEASIBLE,True,0.174484,84,84,,,,,,,,
+05-001-base,5,1,base,20,Greedy,FEASIBLE,True,0.315228,34,34,,,,,,,,
+05-001-base,5,1,base,20,MILP,OPTIMAL,True,47.688431,33,33,33.0,0,,,,,,
+05-001-base,5,1,base,20,CP-SAT,OPTIMAL,True,7.223563,33,33,33.0,0,,,,,,
+05-001-delay,5,1,delay,20,Sequential,REJECTED,False,0.309681,,,,,"J02.move: waited 6s after J02.cut, limit 4s | J05.move: waited 22s after J05.cut, limit 8s",,,,,
+05-001-delay,5,1,delay,20,Greedy,FEASIBLE,True,0.159559,37,20,,,,8,4,0,50.0,3.0
+05-001-delay,5,1,delay,20,MILP,OPTIMAL,True,10.645512,37,20,37.0,0,,8,6,1,75.0,3.125
+05-001-delay,5,1,delay,20,CP-SAT,OPTIMAL,True,4.70817,37,20,37.0,0,,8,5,3,62.5,3.0
+05-001-outage,5,1,outage,20,Sequential,REJECTED,False,0.116039,,,,,"J02.move: waited 11s after J02.cut, limit 4s | J05.move: waited 30s after J05.cut, limit 8s",,,,,
+05-001-outage,5,1,outage,20,Greedy,FEASIBLE,True,0.119603,34,14,,,,7,3,3,42.857142857142854,0.0
+05-001-outage,5,1,outage,20,MILP,OPTIMAL,True,8.139169,34,14,34.0,0,,7,4,3,57.142857142857146,0.14285714285714285
+05-001-outage,5,1,outage,20,CP-SAT,OPTIMAL,True,3.41656,34,14,34.0,0,,7,3,3,42.857142857142854,0.0
+05-001-rush,5,1,rush,24,Sequential,REJECTED,False,0.144739,,,,,"R01.check: deadline 33s missed by 27s | J05.move: waited 23s after J05.cut, limit 8s",,,,,
+05-001-rush,5,1,rush,24,Greedy,FEASIBLE,True,0.194074,39,21,,,,8,3,0,37.5,1.875
+05-001-rush,5,1,rush,24,MILP,OPTIMAL,True,12.892669,39,21,39.0,0,,8,8,0,100.0,4.5
+05-001-rush,5,1,rush,24,CP-SAT,OPTIMAL,True,4.739273,39,21,39.0,0,,8,5,2,62.5,1.875
+05-002-base,5,2,base,20,Sequential,FEASIBLE,True,0.152356,82,82,,,,,,,,
+05-002-base,5,2,base,20,Greedy,FEASIBLE,True,0.420179,33,33,,,,,,,,
+05-002-base,5,2,base,20,MILP,OPTIMAL,True,83.255269,31,31,31.0,0,,,,,,
+05-002-base,5,2,base,20,CP-SAT,OPTIMAL,True,7.816153,31,31,31.0,0,,,,,,
+05-002-delay,5,2,delay,20,Sequential,REJECTED,False,0.099683,,,,,"J01.move: waited 19s after J01.cut, limit 8s | J02.move: waited 14s after J02.cut, limit 8s | J03.move: waited 14s after J03.cut, limit 4s",,,,,
+05-002-delay,5,2,delay,20,Greedy,FEASIBLE,True,0.158693,41,27,,,,10,7,0,70.0,7.1
+05-002-delay,5,2,delay,20,MILP,OPTIMAL,True,12.682898,41,27,41.0,0,,10,8,0,80.0,7.2
+05-002-delay,5,2,delay,20,CP-SAT,OPTIMAL,True,7.162628,41,27,41.0,0,,10,7,0,70.0,7.1
+05-002-outage,5,2,outage,20,Sequential,REJECTED,False,0.122679,,,,,"J01.move: waited 23s after J01.cut, limit 8s | J02.move: waited 18s after J02.cut, limit 8s | J03.move: waited 31s after J03.cut, limit 4s",,,,,
+05-002-outage,5,2,outage,20,Greedy,FEASIBLE,True,0.451912,33,19,,,,10,3,3,30.0,0.0
+05-002-outage,5,2,outage,20,MILP,OPTIMAL,True,24.311819,32,18,32.0,0,,10,6,3,60.0,1.5
+05-002-outage,5,2,outage,20,CP-SAT,OPTIMAL,True,6.358284,32,18,32.0,0,,10,5,3,50.0,1.4
+05-002-rush,5,2,rush,24,Sequential,REJECTED,False,0.306782,,,,,"R01.check: deadline 33s missed by 41s | J01.move: waited 12s after J01.cut, limit 8s | J03.move: waited 20s after J03.cut, limit 4s",,,,,
+05-002-rush,5,2,rush,24,Greedy,REJECTED,False,0.239595,,,,,R01.check: deadline 33s missed by 5s,,,,,
+05-002-rush,5,2,rush,24,MILP,INFEASIBLE,False,9.510646,,,,,,,,,,
+05-002-rush,5,2,rush,24,CP-SAT,INFEASIBLE,False,2.65784,,,,,,,,,,
+05-003-base,5,3,base,20,Sequential,FEASIBLE,True,0.128828,86,86,,,,,,,,
+05-003-base,5,3,base,20,Greedy,FEASIBLE,True,0.384507,32,32,,,,,,,,
+05-003-base,5,3,base,20,MILP,OPTIMAL,True,19.0966,31,31,31.0,0,,,,,,
+05-003-base,5,3,base,20,CP-SAT,OPTIMAL,True,6.652086,31,31,31.0,0,,,,,,
+05-003-delay,5,3,delay,20,Sequential,REJECTED,False,0.110274,,,,,"J04.move: waited 16s after J04.cut, limit 5s | J05.move: waited 23s after J05.cut, limit 4s",,,,,
+05-003-delay,5,3,delay,20,Greedy,FEASIBLE,True,0.144103,35,21,,,,8,5,0,62.5,2.875
+05-003-delay,5,3,delay,20,MILP,OPTIMAL,True,7.413483,35,21,35.0,0,,8,8,1,100.0,3.75
+05-003-delay,5,3,delay,20,CP-SAT,OPTIMAL,True,3.167783,35,21,35.0,0,,8,6,2,75.0,2.875
+05-003-outage,5,3,outage,20,Sequential,REJECTED,False,0.135648,,,,,"J02.move: waited 13s after J02.cut, limit 8s | J04.move: waited 22s after J04.cut, limit 5s | J05.move: waited 32s after J05.cut, limit 4s",,,,,
+05-003-outage,5,3,outage,20,Greedy,FEASIBLE,True,0.22763,32,19,,,,10,1,1,10.0,0.0
+05-003-outage,5,3,outage,20,MILP,OPTIMAL,True,23.297922,32,19,32.0,0,,10,1,1,10.0,0.0
+05-003-outage,5,3,outage,20,CP-SAT,OPTIMAL,True,7.772315,32,19,32.0,0,,10,4,4,40.0,0.0
+05-003-rush,5,3,rush,24,Sequential,REJECTED,False,0.14749,,,,,"R01.check: deadline 33s missed by 43s | J02.move: waited 11s after J02.cut, limit 8s | J05.move: waited 39s after J05.cut, limit 4s",,,,,
+05-003-rush,5,3,rush,24,Greedy,FEASIBLE,True,0.277941,35,23,,,,11,3,1,27.272727272727273,0.36363636363636365
+05-003-rush,5,3,rush,24,MILP,OPTIMAL,True,17.616001,35,23,35.0,0,,11,5,1,45.45454545454545,1.2727272727272727
+05-003-rush,5,3,rush,24,CP-SAT,OPTIMAL,True,5.833682,35,23,35.0,0,,11,5,4,45.45454545454545,0.36363636363636365
+05-004-base,5,4,base,20,Sequential,FEASIBLE,True,0.121334,83,83,,,,,,,,
+05-004-base,5,4,base,20,Greedy,FEASIBLE,True,0.339876,35,35,,,,,,,,
+05-004-base,5,4,base,20,MILP,OPTIMAL,True,53.003915,33,33,33.0,0,,,,,,
+05-004-base,5,4,base,20,CP-SAT,OPTIMAL,True,9.584254,33,33,33.0,0,,,,,,
+05-004-delay,5,4,delay,20,Sequential,FEASIBLE,True,0.112102,64,49,,,,10,10,0,100.0,19.7
+05-004-delay,5,4,delay,20,Greedy,FEASIBLE,True,0.171555,37,22,,,,10,7,0,70.0,2.7
+05-004-delay,5,4,delay,20,MILP,OPTIMAL,True,15.447096,37,22,37.0,0,,10,8,1,80.0,2.9
+05-004-delay,5,4,delay,20,CP-SAT,OPTIMAL,True,7.376717,37,22,37.0,0,,10,8,4,80.0,2.7
+05-004-outage,5,4,outage,20,Sequential,REJECTED,False,0.120335,,,,,"J02.move: waited 12s after J02.cut, limit 8s | J03.move: waited 18s after J03.cut, limit 7s",,,,,
+05-004-outage,5,4,outage,20,Greedy,FEASIBLE,True,0.209036,35,17,,,,10,4,4,40.0,0.0
+05-004-outage,5,4,outage,20,MILP,OPTIMAL,True,16.686141,35,17,35.0,0,,10,7,4,70.0,1.8
+05-004-outage,5,4,outage,20,CP-SAT,OPTIMAL,True,3.61659,35,17,35.0,0,,10,5,4,50.0,0.1
+05-004-rush,5,4,rush,24,Sequential,REJECTED,False,2.056572,,,,,R01.check: deadline 38s missed by 36s,,,,,
+05-004-rush,5,4,rush,24,Greedy,REJECTED,False,0.239754,,,,,R01.check: deadline 38s missed by 1s,,,,,
+05-004-rush,5,4,rush,24,MILP,OPTIMAL,True,21.715518,39,22,39.0,0,,10,4,1,40.0,1.6
+05-004-rush,5,4,rush,24,CP-SAT,OPTIMAL,True,5.789798,39,22,39.0,0,,10,6,4,60.0,1.2
+05-005-base,5,5,base,20,Sequential,FEASIBLE,True,0.200918,87,87,,,,,,,,
+05-005-base,5,5,base,20,Greedy,FEASIBLE,True,0.385131,37,37,,,,,,,,
+05-005-base,5,5,base,20,MILP,OPTIMAL,True,32.435603,35,35,35.0,0,,,,,,
+05-005-base,5,5,base,20,CP-SAT,OPTIMAL,True,6.411822,35,35,35.0,0,,,,,,
+05-005-delay,5,5,delay,20,Sequential,REJECTED,False,0.107607,,,,,"J01.move: waited 14s after J01.cut, limit 6s",,,,,
+05-005-delay,5,5,delay,20,Greedy,FEASIBLE,True,0.263958,44,35,,,,14,8,0,57.142857142857146,5.071428571428571
+05-005-delay,5,5,delay,20,MILP,OPTIMAL,True,29.272813,42,33,42.0,0,,14,13,1,92.85714285714286,8.0
+05-005-delay,5,5,delay,20,CP-SAT,OPTIMAL,True,4.347462,42,33,42.0,0,,14,12,5,85.71428571428571,7.857142857142857
+05-005-outage,5,5,outage,20,Sequential,REJECTED,False,0.40201,,,,,"J01.move: waited 20s after J01.cut, limit 6s | J02.move: waited 26s after J02.cut, limit 9s",,,,,
+05-005-outage,5,5,outage,20,Greedy,REJECTED,False,0.396582,,,,,"J01.move: waited 20s after J01.cut, limit 6s",,,,,
+05-005-outage,5,5,outage,20,MILP,INFEASIBLE,False,10.520742,,,,,,,,,,
+05-005-outage,5,5,outage,20,CP-SAT,INFEASIBLE,False,3.078815,,,,,,,,,,
+05-005-rush,5,5,rush,24,Sequential,REJECTED,False,0.15249,,,,,R01.check: deadline 28s missed by 58s,,,,,
+05-005-rush,5,5,rush,24,Greedy,FEASIBLE,True,0.285435,40,30,,,,14,10,0,71.42857142857143,2.0714285714285716
+05-005-rush,5,5,rush,24,MILP,OPTIMAL,True,30.28197,40,30,40.0,0,,14,10,3,71.42857142857143,2.0714285714285716
+05-005-rush,5,5,rush,24,CP-SAT,OPTIMAL,True,5.73656,40,30,40.0,0,,14,13,4,92.85714285714286,4.214285714285714
+05-006-base,5,6,base,20,Sequential,FEASIBLE,True,0.138048,79,79,,,,,,,,
+05-006-base,5,6,base,20,Greedy,FEASIBLE,True,0.252432,31,31,,,,,,,,
+05-006-base,5,6,base,20,MILP,OPTIMAL,True,44.291863,30,30,30.0,0,,,,,,
+05-006-base,5,6,base,20,CP-SAT,OPTIMAL,True,14.565307,30,30,30.0,0,,,,,,
+05-006-delay,5,6,delay,20,Sequential,FEASIBLE,True,0.136746,74,68,,,,16,16,2,100.0,24.625
+05-006-delay,5,6,delay,20,Greedy,FEASIBLE,True,2.289781,32,26,,,,16,11,1,68.75,2.9375
+05-006-delay,5,6,delay,20,MILP,OPTIMAL,True,46.386818,32,26,32.0,0,,16,15,3,93.75,2.6875
+05-006-delay,5,6,delay,20,CP-SAT,OPTIMAL,True,9.686218,32,26,32.0,0,,16,12,2,75.0,1.75
+05-006-outage,5,6,outage,20,Sequential,REJECTED,False,0.150086,,,,,"J04.move: waited 28s after J04.cut, limit 9s | J05.move: waited 37s after J05.cut, limit 7s",,,,,
+05-006-outage,5,6,outage,20,Greedy,FEASIBLE,True,0.199165,31,20,,,,12,2,1,16.666666666666668,0.16666666666666666
+05-006-outage,5,6,outage,20,MILP,OPTIMAL,True,14.985504,31,20,31.0,0,,12,2,1,16.666666666666668,0.16666666666666666
+05-006-outage,5,6,outage,20,CP-SAT,OPTIMAL,True,4.704684,31,20,31.0,0,,12,5,2,41.666666666666664,0.6666666666666666
+05-006-rush,5,6,rush,24,Sequential,REJECTED,False,0.150739,,,,,"R01.check: deadline 35s missed by 46s | J04.move: waited 28s after J04.cut, limit 9s",,,,,
+05-006-rush,5,6,rush,24,Greedy,FEASIBLE,True,0.297883,36,27,,,,13,4,0,30.76923076923077,2.076923076923077
+05-006-rush,5,6,rush,24,MILP,OPTIMAL,True,38.032746,36,27,36.0,0,,13,7,0,53.84615384615385,2.3846153846153846
+05-006-rush,5,6,rush,24,CP-SAT,OPTIMAL,True,7.870504,36,27,36.0,0,,13,4,1,30.76923076923077,2.076923076923077
+05-007-base,5,7,base,20,Sequential,FEASIBLE,True,0.140437,81,81,,,,,,,,
+05-007-base,5,7,base,20,Greedy,FEASIBLE,True,0.383538,30,30,,,,,,,,
+05-007-base,5,7,base,20,MILP,OPTIMAL,True,155.472689,30,30,30.0,0,,,,,,
+05-007-base,5,7,base,20,CP-SAT,OPTIMAL,True,5.801287,30,30,30.0,0,,,,,,
+05-007-delay,5,7,delay,20,Sequential,REJECTED,False,0.125649,,,,,"J05.move: waited 39s after J05.cut, limit 5s",,,,,
+05-007-delay,5,7,delay,20,Greedy,FEASIBLE,True,0.264974,32,22,,,,11,7,0,63.63636363636363,3.272727272727273
+05-007-delay,5,7,delay,20,MILP,OPTIMAL,True,16.734393,32,22,32.0,0,,11,10,1,90.9090909090909,3.3636363636363638
+05-007-delay,5,7,delay,20,CP-SAT,OPTIMAL,True,7.656067,32,22,32.0,0,,11,8,4,72.72727272727273,3.272727272727273
+05-007-outage,5,7,outage,20,Sequential,REJECTED,False,0.124391,,,,,"J01.move: waited 5s after J01.cut, limit 4s | J02.move: waited 9s after J02.cut, limit 5s",,,,,
+05-007-outage,5,7,outage,20,Greedy,FEASIBLE,True,0.385542,30,22,,,,13,8,1,61.53846153846154,0.8461538461538461
+05-007-outage,5,7,outage,20,MILP,OPTIMAL,True,17.095414,30,22,30.0,0,,13,8,1,61.53846153846154,0.8461538461538461
+05-007-outage,5,7,outage,20,CP-SAT,OPTIMAL,True,6.12024,30,22,30.0,0,,13,9,3,69.23076923076923,0.8461538461538461
+05-007-rush,5,7,rush,24,Sequential,REJECTED,False,0.211097,,,,,"R01.check: deadline 26s missed by 55s | J01.move: waited 5s after J01.cut, limit 4s | J02.move: waited 9s after J02.cut, limit 5s",,,,,
+05-007-rush,5,7,rush,24,Greedy,FEASIBLE,True,0.261645,32,24,,,,13,3,0,23.076923076923077,1.5384615384615385
+05-007-rush,5,7,rush,24,MILP,OPTIMAL,True,43.631869,32,24,32.0,0,,13,8,1,61.53846153846154,1.9230769230769231
+05-007-rush,5,7,rush,24,CP-SAT,OPTIMAL,True,11.5323,32,24,32.0,0,,13,6,4,46.15384615384615,1.5384615384615385
+05-008-base,5,8,base,20,Sequential,FEASIBLE,True,0.130093,93,93,,,,,,,,
+05-008-base,5,8,base,20,Greedy,FEASIBLE,True,0.298598,35,35,,,,,,,,
+05-008-base,5,8,base,20,MILP,OPTIMAL,True,44.017097,35,35,35.0,0,,,,,,
+05-008-base,5,8,base,20,CP-SAT,OPTIMAL,True,6.996146,35,35,35.0,0,,,,,,
+05-008-delay,5,8,delay,20,Sequential,REJECTED,False,0.096861,,,,,"J02.move: waited 18s after J02.cut, limit 6s | J03.move: waited 7s after J03.cut, limit 4s",,,,,
+05-008-delay,5,8,delay,20,Greedy,FEASIBLE,True,0.163737,48,35,,,,10,5,0,50.0,6.5
+05-008-delay,5,8,delay,20,MILP,OPTIMAL,True,23.369948,48,35,48.0,0,,10,7,1,70.0,8.5
+05-008-delay,5,8,delay,20,CP-SAT,OPTIMAL,True,6.230383,48,35,48.0,0,,10,6,3,60.0,6.5
+05-008-outage,5,8,outage,20,Sequential,REJECTED,False,0.122052,,,,,"J02.move: waited 20s after J02.cut, limit 6s | J03.move: waited 22s after J03.cut, limit 4s",,,,,
+05-008-outage,5,8,outage,20,Greedy,FEASIBLE,True,0.144748,35,22,,,,10,4,4,40.0,0.0
+05-008-outage,5,8,outage,20,MILP,OPTIMAL,True,15.236551,35,22,35.0,0,,10,5,4,50.0,0.7
+05-008-outage,5,8,outage,20,CP-SAT,OPTIMAL,True,6.251096,35,22,35.0,0,,10,4,4,40.0,0.0
+05-008-rush,5,8,rush,24,Sequential,REJECTED,False,0.136193,,,,,"R01.check: deadline 31s missed by 50s | J03.move: waited 7s after J03.cut, limit 4s",,,,,
+05-008-rush,5,8,rush,24,Greedy,REJECTED,False,0.199801,,,,,R01.check: deadline 31s missed by 6s,,,,,
+05-008-rush,5,8,rush,24,MILP,OPTIMAL,True,17.989573,42,29,42.0,0,,10,5,2,50.0,4.4
+05-008-rush,5,8,rush,24,CP-SAT,OPTIMAL,True,6.344058,42,29,42.0,0,,10,8,4,80.0,5.0
+05-009-base,5,9,base,20,Sequential,FEASIBLE,True,0.140242,78,78,,,,,,,,
+05-009-base,5,9,base,20,Greedy,FEASIBLE,True,0.26342,30,30,,,,,,,,
+05-009-base,5,9,base,20,MILP,OPTIMAL,True,55.055727,29,29,29.0,0,,,,,,
+05-009-base,5,9,base,20,CP-SAT,OPTIMAL,True,13.919197,29,29,29.0,0,,,,,,
+05-009-delay,5,9,delay,20,Sequential,REJECTED,False,0.139109,,,,,"J01.move: waited 7s after J01.cut, limit 6s",,,,,
+05-009-delay,5,9,delay,20,Greedy,FEASIBLE,True,0.648013,31,25,,,,15,9,1,60.0,1.4666666666666666
+05-009-delay,5,9,delay,20,MILP,OPTIMAL,True,34.837515,31,25,31.0,0,,15,14,2,93.33333333333333,3.8
+05-009-delay,5,9,delay,20,CP-SAT,OPTIMAL,True,10.154095,31,25,31.0,0,,15,13,5,86.66666666666667,3.8
+05-009-outage,5,9,outage,20,Sequential,FEASIBLE,True,0.318655,67,60,,,,15,15,2,100.0,22.733333333333334
+05-009-outage,5,9,outage,20,Greedy,FEASIBLE,True,0.646683,32,25,,,,15,12,3,80.0,2.8666666666666667
+05-009-outage,5,9,outage,20,MILP,OPTIMAL,True,40.906148,31,24,31.0,0,,15,15,2,100.0,4.0
+05-009-outage,5,9,outage,20,CP-SAT,OPTIMAL,True,11.086375,31,24,31.0,0,,15,13,3,86.66666666666667,2.7333333333333334
+05-009-rush,5,9,rush,24,Sequential,REJECTED,False,0.155516,,,,,R01.check: deadline 34s missed by 48s,,,,,
+05-009-rush,5,9,rush,24,Greedy,FEASIBLE,True,0.364624,35,27,,,,14,12,2,85.71428571428571,5.214285714285714
+05-009-rush,5,9,rush,24,MILP,OPTIMAL,True,39.036416,34,26,34.0,0,,14,11,2,78.57142857142857,3.0714285714285716
+05-009-rush,5,9,rush,24,CP-SAT,OPTIMAL,True,8.64742,34,26,34.0,0,,14,8,2,57.142857142857146,2.5714285714285716
+05-010-base,5,10,base,20,Sequential,FEASIBLE,True,0.15757,87,87,,,,,,,,
+05-010-base,5,10,base,20,Greedy,FEASIBLE,True,0.317039,36,36,,,,,,,,
+05-010-base,5,10,base,20,MILP,OPTIMAL,True,29.695232,36,36,36.0,0,,,,,,
+05-010-base,5,10,base,20,CP-SAT,OPTIMAL,True,13.720525,36,36,36.0,0,,,,,,
+05-010-delay,5,10,delay,20,Sequential,REJECTED,False,0.113764,,,,,"J02.move: waited 9s after J02.cut, limit 6s | J05.move: waited 38s after J05.cut, limit 7s",,,,,
+05-010-delay,5,10,delay,20,Greedy,FEASIBLE,True,0.139758,39,24,,,,11,8,0,72.72727272727273,3.4545454545454546
+05-010-delay,5,10,delay,20,MILP,OPTIMAL,True,9.467707,39,24,39.0,0,,11,7,1,63.63636363636363,3.727272727272727
+05-010-delay,5,10,delay,20,CP-SAT,OPTIMAL,True,4.07529,39,24,39.0,0,,11,7,2,63.63636363636363,3.4545454545454546
+05-010-outage,5,10,outage,20,Sequential,FEASIBLE,True,0.115718,76,64,,,,14,14,1,100.0,22.428571428571427
+05-010-outage,5,10,outage,20,Greedy,FEASIBLE,True,0.188891,38,26,,,,14,8,1,57.142857142857146,1.7142857142857142
+05-010-outage,5,10,outage,20,MILP,OPTIMAL,True,29.041338,36,24,36.0,0,,14,9,1,64.28571428571429,3.142857142857143
+05-010-outage,5,10,outage,20,CP-SAT,OPTIMAL,True,9.624807,36,24,36.0,0,,14,9,1,64.28571428571429,3.142857142857143
+05-010-rush,5,10,rush,24,Sequential,REJECTED,False,0.266246,,,,,R01.check: deadline 34s missed by 60s,,,,,
+05-010-rush,5,10,rush,24,Greedy,REJECTED,False,0.281223,,,,,R01.check: deadline 34s missed by 2s,,,,,
+05-010-rush,5,10,rush,24,MILP,OPTIMAL,True,37.236951,47,35,47.0,0,,14,9,2,64.28571428571429,6.571428571428571
+05-010-rush,5,10,rush,24,CP-SAT,OPTIMAL,True,9.046749,47,35,47.0,0,,14,10,3,71.42857142857143,5.357142857142857
+05-011-base,5,11,base,20,Sequential,FEASIBLE,True,0.572047,104,104,,,,,,,,
+05-011-base,5,11,base,20,Greedy,FEASIBLE,True,0.300621,41,41,,,,,,,,
+05-011-base,5,11,base,20,MILP,OPTIMAL,True,69.232203,40,40,40.0,0,,,,,,
+05-011-base,5,11,base,20,CP-SAT,OPTIMAL,True,11.773956,40,40,40.0,0,,,,,,
+05-011-delay,5,11,delay,20,Sequential,REJECTED,False,0.092077,,,,,"J03.move: waited 21s after J03.cut, limit 6s",,,,,
+05-011-delay,5,11,delay,20,Greedy,FEASIBLE,True,0.20889,49,34,,,,11,7,0,63.63636363636363,6.363636363636363
+05-011-delay,5,11,delay,20,MILP,OPTIMAL,True,12.385003,49,34,49.0,0,,11,8,0,72.72727272727273,7.7272727272727275
+05-011-delay,5,11,delay,20,CP-SAT,OPTIMAL,True,4.514341,49,34,49.0,0,,11,8,4,72.72727272727273,6.363636363636363
+05-011-outage,5,11,outage,20,Sequential,REJECTED,False,0.170934,,,,,"J01.move: waited 20s after J01.cut, limit 5s | J02.move: waited 22s after J02.cut, limit 9s",,,,,
+05-011-outage,5,11,outage,20,Greedy,FEASIBLE,True,0.203759,41,27,,,,13,4,4,30.76923076923077,0.0
+05-011-outage,5,11,outage,20,MILP,OPTIMAL,True,22.385738,41,27,41.0,0,,13,10,4,76.92307692307692,4.6923076923076925
+05-011-outage,5,11,outage,20,CP-SAT,OPTIMAL,True,5.103663,41,27,41.0,0,,13,5,5,38.46153846153846,0.0
+05-011-rush,5,11,rush,24,Sequential,REJECTED,False,0.267006,,,,,"R01.check: deadline 34s missed by 59s | J03.move: waited 12s after J03.cut, limit 6s",,,,,
+05-011-rush,5,11,rush,24,Greedy,REJECTED,False,0.385572,,,,,R01.check: deadline 34s missed by 2s,,,,,
+05-011-rush,5,11,rush,24,MILP,OPTIMAL,True,27.416635,45,30,45.0,0,,11,6,1,54.54545454545455,3.6363636363636362
+05-011-rush,5,11,rush,24,CP-SAT,OPTIMAL,True,6.089917,45,30,45.0,0,,11,6,2,54.54545454545455,3.272727272727273
+08-000-base,8,0,base,32,Sequential,FEASIBLE,True,0.361585,136,136,,,,,,,,
+08-000-base,8,0,base,32,Greedy,FEASIBLE,True,0.757608,48,48,,,,,,,,
+08-000-base,8,0,base,32,MILP,FEASIBLE,True,1036.737237,46,46,38.0,17.391304,,,,,,
+08-000-base,8,0,base,32,CP-SAT,OPTIMAL,True,19.089541,45,45,45.0,0,,,,,,
+08-000-delay,8,0,delay,32,Sequential,REJECTED,False,0.195065,,,,,"J06.move: waited 42s after J06.cut, limit 9s | J07.move: waited 41s after J07.cut, limit 8s",,,,,
+08-000-delay,8,0,delay,32,Greedy,FEASIBLE,True,0.278715,48,29,,,,16,7,0,43.75,1.3125
+08-000-delay,8,0,delay,32,MILP,OPTIMAL,True,43.12072,48,29,48.0,0,,16,10,0,62.5,2.875
+08-000-delay,8,0,delay,32,CP-SAT,OPTIMAL,True,4.892816,48,29,48.0,0,,16,8,3,50.0,1.3125
+08-000-outage,8,0,outage,32,Sequential,REJECTED,False,0.188252,,,,,"J06.move: waited 37s after J06.cut, limit 9s | J07.move: waited 39s after J07.cut, limit 8s",,,,,
+08-000-outage,8,0,outage,32,Greedy,REJECTED,False,0.263813,,,,,"J06.move: waited 12s after J06.cut, limit 9s",,,,,
+08-000-outage,8,0,outage,32,MILP,INFEASIBLE,False,10.444218,,,,,,,,,,
+08-000-outage,8,0,outage,32,CP-SAT,INFEASIBLE,False,2.838784,,,,,,,,,,
+08-000-rush,8,0,rush,36,Sequential,REJECTED,False,0.16527,,,,,"R01.check: deadline 44s missed by 62s | J06.move: waited 40s after J06.cut, limit 9s | J07.move: waited 42s after J07.cut, limit 8s",,,,,
+08-000-rush,8,0,rush,36,Greedy,FEASIBLE,True,0.438784,51,32,,,,16,8,0,50.0,3.125
+08-000-rush,8,0,rush,36,MILP,OPTIMAL,True,59.952562,51,32,51.0,0,,16,14,1,87.5,4.625
+08-000-rush,8,0,rush,36,CP-SAT,OPTIMAL,True,8.70373,51,32,51.0,0,,16,10,3,62.5,2.875
+08-001-base,8,1,base,32,Sequential,FEASIBLE,True,0.320077,143,143,,,,,,,,
+08-001-base,8,1,base,32,Greedy,FEASIBLE,True,0.726435,44,44,,,,,,,,
+08-001-base,8,1,base,32,MILP,FEASIBLE,True,1044.812775,49,49,44.0,10.204082,,,,,,
+08-001-base,8,1,base,32,CP-SAT,OPTIMAL,True,22.521471,44,44,44.0,0,,,,,,
+08-001-delay,8,1,delay,32,Sequential,REJECTED,False,0.149231,,,,,"J04.move: waited 18s after J04.cut, limit 4s",,,,,
+08-001-delay,8,1,delay,32,Greedy,FEASIBLE,True,0.208621,51,27,,,,11,5,0,45.45454545454545,3.5454545454545454
+08-001-delay,8,1,delay,32,MILP,OPTIMAL,True,10.771522,51,27,51.0,0,,11,7,0,63.63636363636363,4.0
+08-001-delay,8,1,delay,32,CP-SAT,OPTIMAL,True,4.100086,51,27,51.0,0,,11,6,2,54.54545454545455,3.5454545454545454
+08-001-outage,8,1,outage,32,Sequential,REJECTED,False,0.188805,,,,,"J03.move: waited 6s after J03.cut, limit 4s | J04.move: waited 17s after J04.cut, limit 4s | J07.move: waited 57s after J07.cut, limit 4s",,,,,
+08-001-outage,8,1,outage,32,Greedy,FEASIBLE,True,0.250641,44,21,,,,13,3,3,23.076923076923077,0.0
+08-001-outage,8,1,outage,32,MILP,OPTIMAL,True,21.7517,44,21,44.0,0,,13,3,3,23.076923076923077,0.0
+08-001-outage,8,1,outage,32,CP-SAT,OPTIMAL,True,5.220104,44,21,44.0,0,,13,3,3,23.076923076923077,0.0
+08-001-rush,8,1,rush,36,Sequential,REJECTED,False,0.158834,,,,,"R01.check: deadline 46s missed by 45s | J04.move: waited 11s after J04.cut, limit 4s",,,,,
+08-001-rush,8,1,rush,36,Greedy,FEASIBLE,True,2.953017,54,30,,,,11,3,0,27.272727272727273,2.727272727272727
+08-001-rush,8,1,rush,36,MILP,OPTIMAL,True,62.158173,54,30,54.0,0,,11,8,0,72.72727272727273,5.363636363636363
+08-001-rush,8,1,rush,36,CP-SAT,OPTIMAL,True,24.591388,54,30,54.0,0,,11,8,3,72.72727272727273,3.909090909090909
+08-002-base,8,2,base,32,Sequential,FEASIBLE,True,0.206404,152,152,,,,,,,,
+08-002-base,8,2,base,32,Greedy,FEASIBLE,True,0.603554,58,58,,,,,,,,
+08-002-base,8,2,base,32,MILP,FEASIBLE,True,1032.259201,55,55,45.0,18.181818,,,,,,
+08-002-base,8,2,base,32,CP-SAT,OPTIMAL,True,15.880515,54,54,54.0,0,,,,,,
+08-002-delay,8,2,delay,32,Sequential,FEASIBLE,True,0.160873,124,102,,,,17,17,0,100.0,43.411764705882355
+08-002-delay,8,2,delay,32,Greedy,FEASIBLE,True,0.314113,64,42,,,,17,10,0,58.8235294117647,6.117647058823529
+08-002-delay,8,2,delay,32,MILP,OPTIMAL,True,52.736399,64,42,64.0,0,,17,11,1,64.70588235294117,6.588235294117647
+08-002-delay,8,2,delay,32,CP-SAT,OPTIMAL,True,8.437981,64,42,64.0,0,,17,13,6,76.47058823529412,6.235294117647059
+08-002-outage,8,2,outage,32,Sequential,REJECTED,False,0.227992,,,,,"J06.move: waited 54s after J06.cut, limit 6s",,,,,
+08-002-outage,8,2,outage,32,Greedy,REJECTED,False,0.403799,,,,,"J06.move: waited 29s after J06.cut, limit 6s",,,,,
+08-002-outage,8,2,outage,32,MILP,INFEASIBLE,False,11.68783,,,,,,,,,,
+08-002-outage,8,2,outage,32,CP-SAT,INFEASIBLE,False,2.599911,,,,,,,,,,
+08-002-rush,8,2,rush,36,Sequential,REJECTED,False,0.239328,,,,,R01.check: deadline 37s missed by 86s,,,,,
+08-002-rush,8,2,rush,36,Greedy,FEASIBLE,True,0.402143,59,36,,,,17,12,1,70.58823529411765,2.9411764705882355
+08-002-rush,8,2,rush,36,MILP,OPTIMAL,True,121.265743,58,35,58.0,0,,17,14,3,82.3529411764706,6.294117647058823
+08-002-rush,8,2,rush,36,CP-SAT,OPTIMAL,True,5.821735,58,35,58.0,0,,17,14,6,82.3529411764706,6.647058823529412
+08-003-base,8,3,base,32,Sequential,FEASIBLE,True,0.231884,135,135,,,,,,,,
+08-003-base,8,3,base,32,Greedy,FEASIBLE,True,0.837506,43,43,,,,,,,,
+08-003-base,8,3,base,32,MILP,FEASIBLE,True,1031.842791,48,48,38.0,20.833333,,,,,,
+08-003-base,8,3,base,32,CP-SAT,OPTIMAL,True,13.9333,43,43,43.0,0,,,,,,
+08-003-delay,8,3,delay,32,Sequential,REJECTED,False,0.146526,,,,,"J07.move: waited 77s after J07.cut, limit 7s | J08.move: waited 92s after J08.cut, limit 7s",,,,,
+08-003-delay,8,3,delay,32,Greedy,FEASIBLE,True,0.556343,45,32,,,,21,14,0,66.66666666666667,1.4761904761904763
+08-003-delay,8,3,delay,32,MILP,OPTIMAL,True,142.842877,45,32,45.0,0,,21,17,2,80.95238095238095,3.8095238095238093
+08-003-delay,8,3,delay,32,CP-SAT,OPTIMAL,True,8.349896,45,32,45.0,0,,21,18,8,85.71428571428571,2.0952380952380953
+08-003-outage,8,3,outage,32,Sequential,REJECTED,False,0.262823,,,,,"J07.move: waited 77s after J07.cut, limit 7s | J08.move: waited 89s after J08.cut, limit 7s",,,,,
+08-003-outage,8,3,outage,32,Greedy,FEASIBLE,True,0.422226,44,31,,,,21,12,3,57.142857142857146,0.7619047619047619
+08-003-outage,8,3,outage,32,MILP,OPTIMAL,True,187.864398,44,31,44.0,0,,21,16,3,76.19047619047619,3.1904761904761907
+08-003-outage,8,3,outage,32,CP-SAT,OPTIMAL,True,14.660098,44,31,44.0,0,,21,16,5,76.19047619047619,2.9047619047619047
+08-003-rush,8,3,rush,36,Sequential,REJECTED,False,0.20101,,,,,"R01.check: deadline 38s missed by 91s | J07.move: waited 80s after J07.cut, limit 7s | J08.move: waited 92s after J08.cut, limit 7s",,,,,
+08-003-rush,8,3,rush,36,Greedy,FEASIBLE,True,0.934872,48,36,,,,22,14,2,63.63636363636363,2.9545454545454546
+08-003-rush,8,3,rush,36,MILP,OPTIMAL,True,286.80583,48,36,48.0,0,,22,19,3,86.36363636363636,6.363636363636363
+08-003-rush,8,3,rush,36,CP-SAT,OPTIMAL,True,15.937498,48,36,48.0,0,,22,18,6,81.81818181818181,3.590909090909091
+08-004-base,8,4,base,32,Sequential,FEASIBLE,True,0.225,139,139,,,,,,,,
+08-004-base,8,4,base,32,Greedy,FEASIBLE,True,0.627216,56,56,,,,,,,,
+08-004-base,8,4,base,32,MILP,OPTIMAL,True,489.20754,56,56,56.0,0,,,,,,
+08-004-base,8,4,base,32,CP-SAT,OPTIMAL,True,12.10123,56,56,56.0,0,,,,,,
+08-004-delay,8,4,delay,32,Sequential,REJECTED,False,0.314245,,,,,"J05.move: waited 62s after J05.cut, limit 7s | J08.move: waited 82s after J08.cut, limit 6s",,,,,
+08-004-delay,8,4,delay,32,Greedy,FEASIBLE,True,0.354887,63,46,,,,20,11,0,55.0,4.2
+08-004-delay,8,4,delay,32,MILP,OPTIMAL,True,73.741301,63,46,63.0,0,,20,19,0,95.0,7.65
+08-004-delay,8,4,delay,32,CP-SAT,OPTIMAL,True,16.034993,63,46,63.0,0,,20,14,4,70.0,5.2
+08-004-outage,8,4,outage,32,Sequential,REJECTED,False,0.201202,,,,,"J05.move: waited 53s after J05.cut, limit 7s | J08.move: waited 80s after J08.cut, limit 6s",,,,,
+08-004-outage,8,4,outage,32,Greedy,REJECTED,False,0.361723,,,,,"J08.move: waited 10s after J08.cut, limit 6s",,,,,
+08-004-outage,8,4,outage,32,MILP,INFEASIBLE,False,34.143058,,,,,,,,,,
+08-004-outage,8,4,outage,32,CP-SAT,INFEASIBLE,False,2.725675,,,,,,,,,,
+08-004-rush,8,4,rush,36,Sequential,REJECTED,False,0.211358,,,,,"R01.check: deadline 38s missed by 79s | J03.move: waited 14s after J03.cut, limit 9s | J08.move: waited 73s after J08.cut, limit 6s",,,,,
+08-004-rush,8,4,rush,36,Greedy,REJECTED,False,0.392033,,,,,R01.check: deadline 38s missed by 6s,,,,,
+08-004-rush,8,4,rush,36,MILP,INFEASIBLE,False,11.842411,,,,,,,,,,
+08-004-rush,8,4,rush,36,CP-SAT,INFEASIBLE,False,2.691382,,,,,,,,,,
+08-005-base,8,5,base,32,Sequential,FEASIBLE,True,0.373874,128,128,,,,,,,,
+08-005-base,8,5,base,32,Greedy,FEASIBLE,True,1.040635,45,45,,,,,,,,
+08-005-base,8,5,base,32,MILP,OPTIMAL,True,925.680873,40,40,40.0,0,,,,,,
+08-005-base,8,5,base,32,CP-SAT,OPTIMAL,True,14.302848,40,40,40.0,0,,,,,,
+08-005-delay,8,5,delay,32,Sequential,REJECTED,False,0.42619,,,,,"J01.move: waited 19s after J01.cut, limit 9s | J03.move: waited 21s after J03.cut, limit 4s | J04.move: waited 15s after J04.cut, limit 5s",,,,,
+08-005-delay,8,5,delay,32,Greedy,FEASIBLE,True,0.589153,47,33,,,,19,12,0,63.1578947368421,4.052631578947368
+08-005-delay,8,5,delay,32,MILP,OPTIMAL,True,32.667492,47,33,47.0,0,,19,16,2,84.21052631578948,5.315789473684211
+08-005-delay,8,5,delay,32,CP-SAT,OPTIMAL,True,7.209068,47,33,47.0,0,,19,12,5,63.1578947368421,4.052631578947368
+08-005-outage,8,5,outage,32,Sequential,REJECTED,False,0.228038,,,,,"J02.move: waited 10s after J02.cut, limit 6s",,,,,
+08-005-outage,8,5,outage,32,Greedy,FEASIBLE,True,0.492462,45,35,,,,25,21,4,84.0,5.08
+08-005-outage,8,5,outage,32,MILP,FEASIBLE,True,1022.37556,44,34,36.0,18.181818,,25,23,5,92.0,4.44
+08-005-outage,8,5,outage,32,CP-SAT,OPTIMAL,True,13.929752,44,34,44.0,0,,25,24,3,96.0,4.68
+08-005-rush,8,5,rush,36,Sequential,REJECTED,False,0.250565,,,,,"R01.check: deadline 28s missed by 91s | J04.move: waited 24s after J04.cut, limit 5s",,,,,
+08-005-rush,8,5,rush,36,Greedy,REJECTED,False,0.647669,,,,,R01.check: deadline 28s missed by 4s,,,,,
+08-005-rush,8,5,rush,36,MILP,OPTIMAL,True,463.708702,49,37,49.0,0,,22,17,1,77.27272727272727,5.7272727272727275
+08-005-rush,8,5,rush,36,CP-SAT,OPTIMAL,True,8.472286,49,37,49.0,0,,22,19,5,86.36363636363636,5.2727272727272725
+08-006-base,8,6,base,32,Sequential,FEASIBLE,True,0.209168,140,140,,,,,,,,
+08-006-base,8,6,base,32,Greedy,FEASIBLE,True,0.617906,50,50,,,,,,,,
+08-006-base,8,6,base,32,MILP,OPTIMAL,True,876.692395,50,50,50.0,0,,,,,,
+08-006-base,8,6,base,32,CP-SAT,OPTIMAL,True,16.039117,50,50,50.0,0,,,,,,
+08-006-delay,8,6,delay,32,Sequential,REJECTED,False,0.198452,,,,,"J03.move: waited 18s after J03.cut, limit 8s | J04.move: waited 28s after J04.cut, limit 5s",,,,,
+08-006-delay,8,6,delay,32,Greedy,FEASIBLE,True,0.335344,50,36,,,,22,9,0,40.90909090909091,1.3636363636363635
+08-006-delay,8,6,delay,32,MILP,OPTIMAL,True,51.223403,50,36,50.0,0,,22,17,0,77.27272727272727,5.454545454545454
+08-006-delay,8,6,delay,32,CP-SAT,OPTIMAL,True,11.51948,50,36,50.0,0,,22,18,3,81.81818181818181,4.2272727272727275
+08-006-outage,8,6,outage,32,Sequential,REJECTED,False,0.242071,,,,,"J03.move: waited 16s after J03.cut, limit 8s | J04.move: waited 23s after J04.cut, limit 5s",,,,,
+08-006-outage,8,6,outage,32,Greedy,REJECTED,False,0.423315,,,,,"J02.move: waited 7s after J02.cut, limit 6s | J04.move: waited 6s after J04.cut, limit 5s | J05.move: waited 9s after J05.cut, limit 8s",,,,,
+08-006-outage,8,6,outage,32,MILP,INFEASIBLE,False,12.798956,,,,,,,,,,
+08-006-outage,8,6,outage,32,CP-SAT,INFEASIBLE,False,2.612917,,,,,,,,,,
+08-006-rush,8,6,rush,36,Sequential,REJECTED,False,0.235566,,,,,"R01.check: deadline 35s missed by 81s | J03.move: waited 16s after J03.cut, limit 8s | J04.move: waited 23s after J04.cut, limit 5s",,,,,
+08-006-rush,8,6,rush,36,Greedy,REJECTED,False,0.461782,,,,,R01.check: deadline 35s missed by 1s,,,,,
+08-006-rush,8,6,rush,36,MILP,OPTIMAL,True,39.893594,50,34,50.0,0,,20,18,0,90.0,8.25
+08-006-rush,8,6,rush,36,CP-SAT,OPTIMAL,True,7.814454,50,34,50.0,0,,20,8,2,40.0,1.3
+08-007-base,8,7,base,32,Sequential,FEASIBLE,True,1.659068,128,128,,,,,,,,
+08-007-base,8,7,base,32,Greedy,FEASIBLE,True,2.726866,45,45,,,,,,,,
+08-007-base,8,7,base,32,MILP,FEASIBLE,True,1056.490875,43,43,37.0,13.953488,,,,,,
+08-007-base,8,7,base,32,CP-SAT,OPTIMAL,True,35.016714,43,43,43.0,0,,,,,,
+08-007-delay,8,7,delay,32,Sequential,REJECTED,False,0.531077,,,,,"J03.move: waited 12s after J03.cut, limit 7s | J04.move: waited 26s after J04.cut, limit 4s",,,,,
+08-007-delay,8,7,delay,32,Greedy,FEASIBLE,True,0.303111,49,29,,,,15,11,0,73.33333333333333,4.4
+08-007-delay,8,7,delay,32,MILP,OPTIMAL,True,34.980358,49,29,49.0,0,,15,15,2,100.0,5.6
+08-007-delay,8,7,delay,32,CP-SAT,OPTIMAL,True,10.179215,49,29,49.0,0,,15,12,5,80.0,4.4
+08-007-outage,8,7,outage,32,Sequential,REJECTED,False,0.178068,,,,,"J03.move: waited 18s after J03.cut, limit 7s | J04.move: waited 25s after J04.cut, limit 4s | J08.move: waited 65s after J08.cut, limit 8s",,,,,
+08-007-outage,8,7,outage,32,Greedy,FEASIBLE,True,0.28877,45,27,,,,16,9,3,56.25,2.4375
+08-007-outage,8,7,outage,32,MILP,OPTIMAL,True,48.620895,45,27,45.0,0,,16,12,3,75.0,3.0
+08-007-outage,8,7,outage,32,CP-SAT,OPTIMAL,True,7.763754,45,27,45.0,0,,16,8,6,50.0,1.75
+08-007-rush,8,7,rush,36,Sequential,REJECTED,False,0.205356,,,,,"R01.check: deadline 37s missed by 57s | J03.move: waited 13s after J03.cut, limit 7s | J04.move: waited 20s after J04.cut, limit 4s",,,,,
+08-007-rush,8,7,rush,36,Greedy,FEASIBLE,True,0.63802,48,28,,,,15,9,0,60.0,2.0
+08-007-rush,8,7,rush,36,MILP,OPTIMAL,True,50.284534,48,28,48.0,0,,15,15,1,100.0,4.266666666666667
+08-007-rush,8,7,rush,36,CP-SAT,OPTIMAL,True,10.671487,48,28,48.0,0,,15,12,5,80.0,2.066666666666667
+08-008-base,8,8,base,32,Sequential,FEASIBLE,True,0.396067,144,144,,,,,,,,
+08-008-base,8,8,base,32,Greedy,FEASIBLE,True,0.564353,50,50,,,,,,,,
+08-008-base,8,8,base,32,MILP,OPTIMAL,True,953.486438,49,49,49.0,0,,,,,,
+08-008-base,8,8,base,32,CP-SAT,OPTIMAL,True,13.269754,49,49,49.0,0,,,,,,
+08-008-delay,8,8,delay,32,Sequential,REJECTED,False,0.212879,,,,,"J02.move: waited 8s after J02.cut, limit 6s | J03.move: waited 9s after J03.cut, limit 8s | J05.move: waited 51s after J05.cut, limit 6s",,,,,
+08-008-delay,8,8,delay,32,Greedy,FEASIBLE,True,0.327066,54,36,,,,17,10,0,58.8235294117647,4.0588235294117645
+08-008-delay,8,8,delay,32,MILP,OPTIMAL,True,96.243968,53,35,53.0,0,,17,15,3,88.23529411764706,7.470588235294118
+08-008-delay,8,8,delay,32,CP-SAT,OPTIMAL,True,9.601785,53,35,53.0,0,,17,13,4,76.47058823529412,6.647058823529412
+08-008-outage,8,8,outage,32,Sequential,REJECTED,False,0.271736,,,,,"J05.move: waited 50s after J05.cut, limit 6s | J06.move: waited 57s after J06.cut, limit 4s",,,,,
+08-008-outage,8,8,outage,32,Greedy,FEASIBLE,True,0.376387,53,37,,,,20,14,3,70.0,3.7
+08-008-outage,8,8,outage,32,MILP,OPTIMAL,True,494.89625,52,36,52.0,0,,20,19,3,95.0,5.85
+08-008-outage,8,8,outage,32,CP-SAT,OPTIMAL,True,129.340545,52,36,52.0,0,,20,18,4,90.0,5.6
+08-008-rush,8,8,rush,36,Sequential,REJECTED,False,0.422522,,,,,"R01.check: deadline 34s missed by 85s | J03.move: waited 14s after J03.cut, limit 8s | J05.move: waited 43s after J05.cut, limit 6s",,,,,
+08-008-rush,8,8,rush,36,Greedy,REJECTED,False,0.414919,,,,,R01.check: deadline 34s missed by 2s,,,,,
+08-008-rush,8,8,rush,36,MILP,INFEASIBLE,False,15.130723,,,,,,,,,,
+08-008-rush,8,8,rush,36,CP-SAT,INFEASIBLE,False,3.459036,,,,,,,,,,
+08-009-base,8,9,base,32,Sequential,FEASIBLE,True,0.168717,127,127,,,,,,,,
+08-009-base,8,9,base,32,Greedy,FEASIBLE,True,2.430373,40,40,,,,,,,,
+08-009-base,8,9,base,32,MILP,OPTIMAL,True,365.483967,40,40,40.0,0,,,,,,
+08-009-base,8,9,base,32,CP-SAT,OPTIMAL,True,13.536502,40,40,40.0,0,,,,,,
+08-009-delay,8,9,delay,32,Sequential,REJECTED,False,0.208778,,,,,"J06.move: waited 10s after J06.cut, limit 6s",,,,,
+08-009-delay,8,9,delay,32,Greedy,FEASIBLE,True,0.363938,43,21,,,,11,9,0,81.81818181818181,2.0
+08-009-delay,8,9,delay,32,MILP,OPTIMAL,True,19.251769,43,21,43.0,0,,11,10,2,90.9090909090909,2.909090909090909
+08-009-delay,8,9,delay,32,CP-SAT,OPTIMAL,True,5.293953,43,21,43.0,0,,11,9,4,81.81818181818181,2.0
+08-009-outage,8,9,outage,32,Sequential,REJECTED,False,0.135606,,,,,"J04.move: waited 14s after J04.cut, limit 9s",,,,,
+08-009-outage,8,9,outage,32,Greedy,FEASIBLE,True,0.291059,40,21,,,,16,2,2,12.5,0.0
+08-009-outage,8,9,outage,32,MILP,OPTIMAL,True,31.150204,40,21,40.0,0,,16,11,2,68.75,2.0625
+08-009-outage,8,9,outage,32,CP-SAT,OPTIMAL,True,5.80675,40,21,40.0,0,,16,6,6,37.5,0.0
+08-009-rush,8,9,rush,36,Sequential,REJECTED,False,0.159751,,,,,"R01.check: deadline 43s missed by 49s | J06.move: waited 24s after J06.cut, limit 6s",,,,,
+08-009-rush,8,9,rush,36,Greedy,REJECTED,False,0.562036,,,,,R01.check: deadline 43s missed by 1s,,,,,
+08-009-rush,8,9,rush,36,MILP,OPTIMAL,True,34.789952,48,28,48.0,0,,14,14,2,100.0,5.714285714285714
+08-009-rush,8,9,rush,36,CP-SAT,OPTIMAL,True,8.500939,48,28,48.0,0,,14,10,5,71.42857142857143,4.357142857142857
+08-010-base,8,10,base,32,Sequential,FEASIBLE,True,0.26306,137,137,,,,,,,,
+08-010-base,8,10,base,32,Greedy,FEASIBLE,True,0.843205,46,46,,,,,,,,
+08-010-base,8,10,base,32,MILP,OPTIMAL,True,440.942215,44,44,44.0,0,,,,,,
+08-010-base,8,10,base,32,CP-SAT,OPTIMAL,True,18.270689,44,44,44.0,0,,,,,,
+08-010-delay,8,10,delay,32,Sequential,REJECTED,False,0.171132,,,,,"J01.move: waited 8s after J01.cut, limit 4s | J06.move: waited 64s after J06.cut, limit 4s",,,,,
+08-010-delay,8,10,delay,32,Greedy,FEASIBLE,True,0.47629,51,39,,,,24,17,0,70.83333333333333,3.375
+08-010-delay,8,10,delay,32,MILP,OPTIMAL,True,32.139963,51,39,51.0,0,,24,23,0,95.83333333333333,7.625
+08-010-delay,8,10,delay,32,CP-SAT,OPTIMAL,True,5.713533,51,39,51.0,0,,24,20,5,83.33333333333333,3.5416666666666665
+08-010-outage,8,10,outage,32,Sequential,REJECTED,False,1.869612,,,,,"J01.move: waited 12s after J01.cut, limit 4s | J06.move: waited 75s after J06.cut, limit 4s",,,,,
+08-010-outage,8,10,outage,32,Greedy,REJECTED,False,0.460075,,,,,"J02.move: waited 6s after J02.cut, limit 4s",,,,,
+08-010-outage,8,10,outage,32,MILP,OPTIMAL,True,79.772699,46,32,46.0,0,,23,14,3,60.869565217391305,3.4782608695652173
+08-010-outage,8,10,outage,32,CP-SAT,OPTIMAL,True,12.169124,46,32,46.0,0,,23,21,5,91.30434782608695,4.739130434782608
+08-010-rush,8,10,rush,36,Sequential,REJECTED,False,0.207235,,,,,"R01.check: deadline 32s missed by 96s | J06.move: waited 64s after J06.cut, limit 4s",,,,,
+08-010-rush,8,10,rush,36,Greedy,REJECTED,False,0.842491,,,,,R01.check: deadline 32s missed by 3s,,,,,
+08-010-rush,8,10,rush,36,MILP,OPTIMAL,True,108.390394,50,36,50.0,0,,23,23,3,100.0,6.826086956521739
+08-010-rush,8,10,rush,36,CP-SAT,OPTIMAL,True,11.401507,50,36,50.0,0,,23,23,4,100.0,6.0
+08-011-base,8,11,base,32,Sequential,FEASIBLE,True,0.188407,140,140,,,,,,,,
+08-011-base,8,11,base,32,Greedy,FEASIBLE,True,0.548866,44,44,,,,,,,,
+08-011-base,8,11,base,32,MILP,FEASIBLE,True,1030.504163,43,43,37.0,13.953488,,,,,,
+08-011-base,8,11,base,32,CP-SAT,OPTIMAL,True,22.724805,43,43,43.0,0,,,,,,
+08-011-delay,8,11,delay,32,Sequential,REJECTED,False,0.255347,,,,,"J05.move: waited 36s after J05.cut, limit 7s | J07.move: waited 71s after J07.cut, limit 5s | J08.move: waited 61s after J08.cut, limit 4s",,,,,
+08-011-delay,8,11,delay,32,Greedy,FEASIBLE,True,0.292581,56,38,,,,17,12,0,70.58823529411765,6.235294117647059
+08-011-delay,8,11,delay,32,MILP,OPTIMAL,True,16.406006,55,37,55.0,0,,17,13,0,76.47058823529412,6.0588235294117645
+08-011-delay,8,11,delay,32,CP-SAT,OPTIMAL,True,5.443408,55,37,55.0,0,,17,12,2,70.58823529411765,5.529411764705882
+08-011-outage,8,11,outage,32,Sequential,REJECTED,False,0.157927,,,,,"J04.move: waited 40s after J04.cut, limit 4s | J05.move: waited 36s after J05.cut, limit 7s | J07.move: waited 71s after J07.cut, limit 5s | J08.move: waited 74s after J08.cut, limit 4s",,,,,
+08-011-outage,8,11,outage,32,Greedy,REJECTED,False,1.602342,,,,,"J05.move: waited 13s after J05.cut, limit 7s | J07.move: waited 7s after J07.cut, limit 5s | J08.move: waited 16s after J08.cut, limit 4s",,,,,
+08-011-outage,8,11,outage,32,MILP,INFEASIBLE,False,23.038156,,,,,,,,,,
+08-011-outage,8,11,outage,32,CP-SAT,INFEASIBLE,False,4.305807,,,,,,,,,,
+08-011-rush,8,11,rush,36,Sequential,REJECTED,False,0.217421,,,,,"R01.check: deadline 38s missed by 81s | J04.move: waited 40s after J04.cut, limit 4s | J05.move: waited 36s after J05.cut, limit 7s | J07.move: waited 71s after J07.cut, limit 5s | J08.move: waited 74s after J08.cut, limit 4s",,,,,
+08-011-rush,8,11,rush,36,Greedy,REJECTED,False,0.414768,,,,,R01.check: deadline 38s missed by 4s,,,,,
+08-011-rush,8,11,rush,36,MILP,INFEASIBLE,False,17.199403,,,,,,,,,,
+08-011-rush,8,11,rush,36,CP-SAT,INFEASIBLE,False,2.320561,,,,,,,,,,
+12-000-base,12,0,base,48,Sequential,FEASIBLE,True,0.273236,203,203,,,,,,,,
+12-000-base,12,0,base,48,Greedy,FEASIBLE,True,2.367928,62,62,,,,,,,,
+12-000-base,12,0,base,48,MILP,FEASIBLE,True,1050.152718,78,78,46.0,41.025641,,,,,,
+12-000-base,12,0,base,48,CP-SAT,OPTIMAL,True,36.021216,59,59,59.0,0,,,,,,
+12-000-delay,12,0,delay,48,Sequential,REJECTED,False,0.260173,,,,,"J09.move: waited 81s after J09.cut, limit 6s | J10.move: waited 84s after J10.cut, limit 7s",,,,,
+12-000-delay,12,0,delay,48,Greedy,FEASIBLE,True,0.676897,65,44,,,,30,14,0,46.666666666666664,1.3
+12-000-delay,12,0,delay,48,MILP,OPTIMAL,True,827.454515,62,41,62.0,0,,30,29,4,96.66666666666667,9.3
+12-000-delay,12,0,delay,48,CP-SAT,OPTIMAL,True,12.384337,62,41,62.0,0,,30,23,7,76.66666666666667,8.466666666666667
+12-000-outage,12,0,outage,48,Sequential,REJECTED,False,0.27402,,,,,"J09.move: waited 76s after J09.cut, limit 6s | J10.move: waited 82s after J10.cut, limit 7s",,,,,
+12-000-outage,12,0,outage,48,Greedy,REJECTED,False,0.622678,,,,,"J04.move: waited 5s after J04.cut, limit 4s",,,,,
+12-000-outage,12,0,outage,48,MILP,FEASIBLE,True,1021.264064,60,35,53.0,11.666667,,28,27,3,96.42857142857143,7.392857142857143
+12-000-outage,12,0,outage,48,CP-SAT,OPTIMAL,True,13.984079,60,35,60.0,0,,28,26,5,92.85714285714286,7.035714285714286
+12-000-rush,12,0,rush,52,Sequential,REJECTED,False,0.492664,,,,,"R01.check: deadline 49s missed by 109s | J09.move: waited 76s after J09.cut, limit 6s | J10.move: waited 82s after J10.cut, limit 7s",,,,,
+12-000-rush,12,0,rush,52,Greedy,FEASIBLE,True,0.841823,64,39,,,,28,10,1,35.714285714285715,1.8214285714285714
+12-000-rush,12,0,rush,52,MILP,FEASIBLE,True,1038.629279,64,39,52.0,18.75,,28,24,2,85.71428571428571,11.571428571428571
+12-000-rush,12,0,rush,52,CP-SAT,OPTIMAL,True,16.728009,62,37,62.0,0,,28,19,7,67.85714285714286,4.678571428571429
+12-001-base,12,1,base,48,Sequential,FEASIBLE,True,0.267303,197,197,,,,,,,,
+12-001-base,12,1,base,48,Greedy,FEASIBLE,True,3.229409,60,60,,,,,,,,
+12-001-base,12,1,base,48,MILP,FEASIBLE,True,1080.268882,73,73,45.0,38.356164,,,,,,
+12-001-base,12,1,base,48,CP-SAT,OPTIMAL,True,155.309138,58,58,58.0,0,,,,,,
+12-001-delay,12,1,delay,48,Sequential,REJECTED,False,0.32418,,,,,"J02.move: waited 7s after J02.cut, limit 6s | J07.move: waited 48s after J07.cut, limit 8s | J10.move: waited 86s after J10.cut, limit 9s",,,,,
+12-001-delay,12,1,delay,48,Greedy,FEASIBLE,True,1.94417,66,42,,,,28,17,0,60.714285714285715,2.392857142857143
+12-001-delay,12,1,delay,48,MILP,OPTIMAL,True,156.49523,65,41,65.0,0,,28,21,2,75.0,4.607142857142857
+12-001-delay,12,1,delay,48,CP-SAT,OPTIMAL,True,7.183684,65,41,65.0,0,,28,22,6,78.57142857142857,6.392857142857143
+12-001-outage,12,1,outage,48,Sequential,REJECTED,False,0.546906,,,,,"J07.move: waited 48s after J07.cut, limit 8s | J10.move: waited 79s after J10.cut, limit 9s",,,,,
+12-001-outage,12,1,outage,48,Greedy,FEASIBLE,True,1.092101,60,36,,,,28,17,2,60.714285714285715,2.6785714285714284
+12-001-outage,12,1,outage,48,MILP,OPTIMAL,True,402.598745,59,35,59.0,0,,28,24,6,85.71428571428571,4.714285714285714
+12-001-outage,12,1,outage,48,CP-SAT,OPTIMAL,True,13.181077,59,35,59.0,0,,28,22,5,78.57142857142857,5.142857142857143
+12-001-rush,12,1,rush,52,Sequential,REJECTED,False,0.31722,,,,,"R01.check: deadline 45s missed by 109s | J07.move: waited 48s after J07.cut, limit 8s | J10.move: waited 79s after J10.cut, limit 9s",,,,,
+12-001-rush,12,1,rush,52,Greedy,REJECTED,False,0.912849,,,,,R01.check: deadline 45s missed by 3s,,,,,
+12-001-rush,12,1,rush,52,MILP,OPTIMAL,True,276.678623,67,43,67.0,0,,28,24,6,85.71428571428571,7.392857142857143
+12-001-rush,12,1,rush,52,CP-SAT,OPTIMAL,True,48.38407,67,43,67.0,0,,28,27,8,96.42857142857143,8.464285714285714
+12-002-base,12,2,base,48,Sequential,FEASIBLE,True,0.229538,195,195,,,,,,,,
+12-002-base,12,2,base,48,Greedy,FEASIBLE,True,1.985083,56,56,,,,,,,,
+12-002-base,12,2,base,48,MILP,FEASIBLE,True,1106.081942,72,72,48.0,33.333333,,,,,,
+12-002-base,12,2,base,48,CP-SAT,OPTIMAL,True,72.879185,56,56,56.0,0,,,,,,
+12-002-delay,12,2,delay,48,Sequential,REJECTED,False,0.729201,,,,,"J11.move: waited 86s after J11.cut, limit 6s | J12.move: waited 106s after J12.cut, limit 9s",,,,,
+12-002-delay,12,2,delay,48,Greedy,FEASIBLE,True,0.921727,65,44,,,,24,16,2,66.66666666666667,6.625
+12-002-delay,12,2,delay,48,MILP,OPTIMAL,True,150.322122,64,43,64.0,0,,24,19,1,79.16666666666667,8.75
+12-002-delay,12,2,delay,48,CP-SAT,OPTIMAL,True,8.114245,64,43,64.0,0,,24,23,7,95.83333333333333,10.625
+12-002-outage,12,2,outage,48,Sequential,REJECTED,False,0.224192,,,,,"J02.move: waited 11s after J02.cut, limit 7s | J06.move: waited 59s after J06.cut, limit 6s | J07.move: waited 68s after J07.cut, limit 8s",,,,,
+12-002-outage,12,2,outage,48,Greedy,FEASIBLE,True,0.71701,62,44,,,,29,21,4,72.41379310344827,5.827586206896552
+12-002-outage,12,2,outage,48,MILP,FEASIBLE,True,1031.508876,59,41,49.0,16.949153,,29,26,3,89.65517241379311,4.551724137931035
+12-002-outage,12,2,outage,48,CP-SAT,OPTIMAL,True,74.318904,59,41,59.0,0,,29,28,9,96.55172413793103,6.103448275862069
+12-002-rush,12,2,rush,52,Sequential,REJECTED,False,1.204323,,,,,"R01.check: deadline 40s missed by 120s | J06.move: waited 53s after J06.cut, limit 6s | J11.move: waited 94s after J11.cut, limit 6s",,,,,
+12-002-rush,12,2,rush,52,Greedy,REJECTED,False,0.9777,,,,,R01.check: deadline 40s missed by 4s,,,,,
+12-002-rush,12,2,rush,52,MILP,FEASIBLE,True,1031.763628,62,43,54.0,12.903226,,27,23,5,85.18518518518519,5.296296296296297
+12-002-rush,12,2,rush,52,CP-SAT,OPTIMAL,True,21.523208,62,43,62.0,0,,27,24,5,88.88888888888889,9.25925925925926
+12-003-base,12,3,base,48,Sequential,FEASIBLE,True,0.360009,207,207,,,,,,,,
+12-003-base,12,3,base,48,Greedy,FEASIBLE,True,1.235656,65,65,,,,,,,,
+12-003-base,12,3,base,48,MILP,FEASIBLE,True,1080.533122,79,79,47.0,40.506329,,,,,,
+12-003-base,12,3,base,48,CP-SAT,OPTIMAL,True,48.374073,60,60,60.0,0,,,,,,
+12-003-delay,12,3,delay,48,Sequential,REJECTED,False,0.529896,,,,,"J05.move: waited 36s after J05.cut, limit 8s",,,,,
+12-003-delay,12,3,delay,48,Greedy,FEASIBLE,True,1.117185,68,50,,,,32,20,1,62.5,2.9375
+12-003-delay,12,3,delay,48,MILP,FEASIBLE,True,1036.458744,63,45,52.0,17.460317,,32,29,6,90.625,9.46875
+12-003-delay,12,3,delay,48,CP-SAT,OPTIMAL,True,14.464316,62,44,62.0,0,,32,26,5,81.25,9.21875
+12-003-outage,12,3,outage,48,Sequential,REJECTED,False,0.457204,,,,,"J05.move: waited 39s after J05.cut, limit 8s | J10.move: waited 114s after J10.cut, limit 5s",,,,,
+12-003-outage,12,3,outage,48,Greedy,FEASIBLE,True,1.270299,67,51,,,,35,25,5,71.42857142857143,5.2
+12-003-outage,12,3,outage,48,MILP,FEASIBLE,True,1066.642924,69,53,50.0,27.536232,,35,32,5,91.42857142857143,11.685714285714285
+12-003-outage,12,3,outage,48,CP-SAT,OPTIMAL,True,57.131611,62,46,62.0,0,,35,32,9,91.42857142857143,9.714285714285714
+12-003-rush,12,3,rush,52,Sequential,REJECTED,False,0.354554,,,,,"R01.check: deadline 40s missed by 137s | J05.move: waited 33s after J05.cut, limit 8s",,,,,
+12-003-rush,12,3,rush,52,Greedy,REJECTED,False,4.265356,,,,,R01.check: deadline 40s missed by 8s,,,,,
+12-003-rush,12,3,rush,52,MILP,FEASIBLE,True,1047.063206,70,53,53.0,24.285714,,32,31,7,96.875,9.71875
+12-003-rush,12,3,rush,52,CP-SAT,OPTIMAL,True,51.32013,64,47,64.0,0,,32,27,4,84.375,9.53125
+12-004-base,12,4,base,48,Sequential,FEASIBLE,True,0.281022,207,207,,,,,,,,
+12-004-base,12,4,base,48,Greedy,FEASIBLE,True,1.381863,65,65,,,,,,,,
+12-004-base,12,4,base,48,MILP,FEASIBLE,True,1074.254649,75,75,43.06,42.586667,,,,,,
+12-004-base,12,4,base,48,CP-SAT,OPTIMAL,True,42.191374,62,62,62.0,0,,,,,,
+12-004-delay,12,4,delay,48,Sequential,REJECTED,False,0.322211,,,,,"J01.move: waited 15s after J01.cut, limit 8s | J11.move: waited 128s after J11.cut, limit 8s | J12.move: waited 143s after J12.cut, limit 9s",,,,,
+12-004-delay,12,4,delay,48,Greedy,FEASIBLE,True,0.739483,65,48,,,,34,20,0,58.8235294117647,3.5294117647058822
+12-004-delay,12,4,delay,48,MILP,FEASIBLE,True,1026.092494,65,48,52.0,20.0,,34,31,5,91.17647058823529,8.911764705882353
+12-004-delay,12,4,delay,48,CP-SAT,OPTIMAL,True,11.727944,65,48,65.0,0,,34,25,4,73.52941176470588,10.382352941176471
+12-004-outage,12,4,outage,48,Sequential,REJECTED,False,0.296386,,,,,"J01.move: waited 17s after J01.cut, limit 8s | J11.move: waited 137s after J11.cut, limit 8s | J12.move: waited 145s after J12.cut, limit 9s",,,,,
+12-004-outage,12,4,outage,48,Greedy,REJECTED,False,1.597801,,,,,"J01.move: waited 20s after J01.cut, limit 8s | J02.move: waited 13s after J02.cut, limit 4s | J05.move: waited 7s after J05.cut, limit 6s | J06.move: waited 10s after J06.cut, limit 7s | J07.move: waited 8s after J07.cut, limit 5s | J08.move: waited 9s after J08.cut, limit 5s | J09.move: waited 11s after J09.cut, limit 6s | J10.move: waited 10s after J10.cut, limit 4s | J11.move: waited 16s after J11.cut, limit 8s",,,,,
+12-004-outage,12,4,outage,48,MILP,INFEASIBLE,False,22.681914,,,,,,,,,,
+12-004-outage,12,4,outage,48,CP-SAT,INFEASIBLE,False,2.827795,,,,,,,,,,
+12-004-rush,12,4,rush,52,Sequential,REJECTED,False,0.302135,,,,,"R01.check: deadline 40s missed by 132s | J11.move: waited 119s after J11.cut, limit 8s | J12.move: waited 127s after J12.cut, limit 9s",,,,,
+12-004-rush,12,4,rush,52,Greedy,REJECTED,False,5.026828,,,,,R01.check: deadline 40s missed by 4s,,,,,
+12-004-rush,12,4,rush,52,MILP,FEASIBLE,True,1028.334099,74,55,56.0,24.324324,,31,28,2,90.3225806451613,13.838709677419354
+12-004-rush,12,4,rush,52,CP-SAT,OPTIMAL,True,14.859859,69,50,69.0,0,,31,25,5,80.64516129032258,6.032258064516129
+12-005-base,12,5,base,48,Sequential,FEASIBLE,True,0.27266,217,217,,,,,,,,
+12-005-base,12,5,base,48,Greedy,FEASIBLE,True,1.548145,67,67,,,,,,,,
+12-005-base,12,5,base,48,MILP,FEASIBLE,True,1069.211259,77,77,42.004058,45.449275,,,,,,
+12-005-base,12,5,base,48,CP-SAT,OPTIMAL,True,250.940801,61,61,61.0,0,,,,,,
+12-005-delay,12,5,delay,48,Sequential,REJECTED,False,0.245572,,,,,"J09.move: waited 71s after J09.cut, limit 6s | J12.move: waited 112s after J12.cut, limit 8s",,,,,
+12-005-delay,12,5,delay,48,Greedy,FEASIBLE,True,0.561389,73,48,,,,24,19,0,79.16666666666667,7.125
+12-005-delay,12,5,delay,48,MILP,OPTIMAL,True,221.614982,71,46,71.0,0,,24,19,2,79.16666666666667,7.791666666666667
+12-005-delay,12,5,delay,48,CP-SAT,OPTIMAL,True,16.030879,71,46,71.0,0,,24,22,6,91.66666666666667,10.666666666666666
+12-005-outage,12,5,outage,48,Sequential,REJECTED,False,0.591794,,,,,"J09.move: waited 73s after J09.cut, limit 6s | J11.move: waited 105s after J11.cut, limit 5s | J12.move: waited 105s after J12.cut, limit 8s",,,,,
+12-005-outage,12,5,outage,48,Greedy,FEASIBLE,True,0.969688,68,44,,,,25,12,1,48.0,0.64
+12-005-outage,12,5,outage,48,MILP,FEASIBLE,True,1086.605563,68,44,55.0,19.117647,,25,24,2,96.0,6.88
+12-005-outage,12,5,outage,48,CP-SAT,OPTIMAL,True,34.101957,68,44,68.0,0,,25,22,3,88.0,6.56
+12-005-rush,12,5,rush,52,Sequential,REJECTED,False,0.230444,,,,,"R01.check: deadline 47s missed by 110s | J09.move: waited 71s after J09.cut, limit 6s | J12.move: waited 99s after J12.cut, limit 8s",,,,,
+12-005-rush,12,5,rush,52,Greedy,FEASIBLE,True,0.682137,71,45,,,,23,15,0,65.21739130434783,4.608695652173913
+12-005-rush,12,5,rush,52,MILP,OPTIMAL,True,313.217151,69,43,69.0,0,,23,18,3,78.26086956521739,7.478260869565218
+12-005-rush,12,5,rush,52,CP-SAT,OPTIMAL,True,12.2569,69,43,69.0,0,,23,18,6,78.26086956521739,6.782608695652174
+12-006-base,12,6,base,48,Sequential,FEASIBLE,True,0.272706,226,226,,,,,,,,
+12-006-base,12,6,base,48,Greedy,FEASIBLE,True,2.752294,67,67,,,,,,,,
+12-006-base,12,6,base,48,MILP,FEASIBLE,True,1075.549482,92,92,50.0,45.652174,,,,,,
+12-006-base,12,6,base,48,CP-SAT,OPTIMAL,True,48.977499,62,62,62.0,0,,,,,,
+12-006-delay,12,6,delay,48,Sequential,REJECTED,False,0.224013,,,,,"J01.move: waited 9s after J01.cut, limit 4s | J02.move: waited 6s after J02.cut, limit 4s | J07.move: waited 69s after J07.cut, limit 6s",,,,,
+12-006-delay,12,6,delay,48,Greedy,FEASIBLE,True,0.919306,66,50,,,,37,31,3,83.78378378378379,4.27027027027027
+12-006-delay,12,6,delay,48,MILP,FEASIBLE,True,1033.955902,70,54,51.0,27.142857,,37,35,4,94.5945945945946,13.243243243243244
+12-006-delay,12,6,delay,48,CP-SAT,OPTIMAL,True,16.339201,66,50,66.0,0,,37,33,4,89.1891891891892,9.027027027027026
+12-006-outage,12,6,outage,48,Sequential,REJECTED,False,0.302564,,,,,"J01.move: waited 8s after J01.cut, limit 4s | J02.move: waited 8s after J02.cut, limit 4s | J07.move: waited 68s after J07.cut, limit 6s",,,,,
+12-006-outage,12,6,outage,48,Greedy,FEASIBLE,True,0.844392,68,52,,,,37,30,5,81.08108108108108,2.7027027027027026
+12-006-outage,12,6,outage,48,MILP,FEASIBLE,True,1033.287933,66,50,51.0,22.727273,,37,30,6,81.08108108108108,7.135135135135135
+12-006-outage,12,6,outage,48,CP-SAT,OPTIMAL,True,35.216075,64,48,64.0,0,,37,34,9,91.89189189189189,7.108108108108108
+12-006-rush,12,6,rush,52,Sequential,REJECTED,False,3.384489,,,,,"R01.check: deadline 41s missed by 160s | J07.move: waited 59s after J07.cut, limit 6s",,,,,
+12-006-rush,12,6,rush,52,Greedy,FEASIBLE,True,1.044822,73,56,,,,35,19,0,54.285714285714285,2.4857142857142858
+12-006-rush,12,6,rush,52,MILP,FEASIBLE,True,1042.193086,69,52,56.0,18.84058,,35,33,5,94.28571428571429,8.8
+12-006-rush,12,6,rush,52,CP-SAT,OPTIMAL,True,48.820292,69,52,69.0,0,,35,26,7,74.28571428571429,4.314285714285714
+12-007-base,12,7,base,48,Sequential,FEASIBLE,True,0.281154,219,219,,,,,,,,
+12-007-base,12,7,base,48,Greedy,FEASIBLE,True,2.035073,69,69,,,,,,,,
+12-007-base,12,7,base,48,MILP,FEASIBLE,True,1060.265458,79,79,50.0,36.708861,,,,,,
+12-007-base,12,7,base,48,CP-SAT,OPTIMAL,True,33.180097,67,67,67.0,0,,,,,,
+12-007-delay,12,7,delay,48,Sequential,REJECTED,False,0.356491,,,,,"J04.move: waited 44s after J04.cut, limit 4s",,,,,
+12-007-delay,12,7,delay,48,Greedy,FEASIBLE,True,0.978406,72,47,,,,27,19,0,70.37037037037037,2.962962962962963
+12-007-delay,12,7,delay,48,MILP,FEASIBLE,True,1027.64879,70,45,62.0,11.428571,,27,26,3,96.29629629629629,8.666666666666666
+12-007-delay,12,7,delay,48,CP-SAT,OPTIMAL,True,11.567532,70,45,70.0,0,,27,23,6,85.18518518518519,9.555555555555555
+12-007-outage,12,7,outage,48,Sequential,REJECTED,False,0.202928,,,,,"J04.move: waited 38s after J04.cut, limit 4s",,,,,
+12-007-outage,12,7,outage,48,Greedy,FEASIBLE,True,0.563252,70,41,,,,25,11,1,44.0,0.44
+12-007-outage,12,7,outage,48,MILP,FEASIBLE,True,1019.999216,69,40,55.0,20.289855,,25,25,4,100.0,10.2
+12-007-outage,12,7,outage,48,CP-SAT,OPTIMAL,True,7.534774,69,40,69.0,0,,25,24,4,96.0,7.72
+12-007-rush,12,7,rush,52,Sequential,REJECTED,False,0.272713,,,,,"R01.check: deadline 49s missed by 120s | J04.move: waited 37s after J04.cut, limit 4s",,,,,
+12-007-rush,12,7,rush,52,Greedy,FEASIBLE,True,0.857961,73,46,,,,26,15,0,57.69230769230769,4.076923076923077
+12-007-rush,12,7,rush,52,MILP,OPTIMAL,True,949.641518,72,45,72.0,0,,26,25,0,96.15384615384616,10.192307692307692
+12-007-rush,12,7,rush,52,CP-SAT,OPTIMAL,True,22.44484,72,45,72.0,0,,26,25,6,96.15384615384616,9.5
+12-008-base,12,8,base,48,Sequential,FEASIBLE,True,0.879384,213,213,,,,,,,,
+12-008-base,12,8,base,48,Greedy,FEASIBLE,True,2.440456,66,66,,,,,,,,
+12-008-base,12,8,base,48,MILP,FEASIBLE,True,1059.318662,79,79,47.0,40.506329,,,,,,
+12-008-base,12,8,base,48,CP-SAT,OPTIMAL,True,85.145737,61,61,61.0,0,,,,,,
+12-008-delay,12,8,delay,48,Sequential,REJECTED,False,1.594599,,,,,"J06.move: waited 47s after J06.cut, limit 7s",,,,,
+12-008-delay,12,8,delay,48,Greedy,FEASIBLE,True,0.626172,72,45,,,,25,19,0,76.0,5.88
+12-008-delay,12,8,delay,48,MILP,OPTIMAL,True,211.165256,71,44,71.0,0,,25,22,0,88.0,6.92
+12-008-delay,12,8,delay,48,CP-SAT,OPTIMAL,True,10.819724,71,44,71.0,0,,25,20,7,80.0,6.36
+12-008-outage,12,8,outage,48,Sequential,REJECTED,False,0.244673,,,,,"J06.move: waited 34s after J06.cut, limit 7s | J10.move: waited 95s after J10.cut, limit 7s",,,,,
+12-008-outage,12,8,outage,48,Greedy,FEASIBLE,True,0.958619,67,43,,,,28,22,4,78.57142857142857,2.7142857142857144
+12-008-outage,12,8,outage,48,MILP,FEASIBLE,True,1033.025362,68,44,55.0,19.117647,,28,25,5,89.28571428571429,5.142857142857143
+12-008-outage,12,8,outage,48,CP-SAT,OPTIMAL,True,26.458819,66,42,66.0,0,,28,22,7,78.57142857142857,5.607142857142857
+12-008-rush,12,8,rush,52,Sequential,REJECTED,False,0.417711,,,,,"R01.check: deadline 45s missed by 104s | J06.move: waited 34s after J06.cut, limit 7s",,,,,
+12-008-rush,12,8,rush,52,Greedy,REJECTED,False,1.223963,,,,,R01.check: deadline 45s missed by 1s,,,,,
+12-008-rush,12,8,rush,52,MILP,OPTIMAL,True,1033.883675,70,42,70.0,0,,24,17,2,70.83333333333333,4.208333333333333
+12-008-rush,12,8,rush,52,CP-SAT,OPTIMAL,True,15.43139,70,42,70.0,0,,24,17,6,70.83333333333333,5.041666666666667
+12-009-base,12,9,base,48,Sequential,FEASIBLE,True,0.228677,196,196,,,,,,,,
+12-009-base,12,9,base,48,Greedy,FEASIBLE,True,1.3793,62,62,,,,,,,,
+12-009-base,12,9,base,48,MILP,FEASIBLE,True,1054.099919,81,81,49.0,39.506173,,,,,,
+12-009-base,12,9,base,48,CP-SAT,OPTIMAL,True,46.387747,58,58,58.0,0,,,,,,
+12-009-delay,12,9,delay,48,Sequential,REJECTED,False,1.879663,,,,,"J05.move: waited 34s after J05.cut, limit 8s",,,,,
+12-009-delay,12,9,delay,48,Greedy,FEASIBLE,True,0.845026,64,44,,,,34,14,0,41.1764705882353,1.3529411764705883
+12-009-delay,12,9,delay,48,MILP,FEASIBLE,True,1042.605119,63,43,54.0,14.285714,,34,33,7,97.05882352941177,10.235294117647058
+12-009-delay,12,9,delay,48,CP-SAT,OPTIMAL,True,13.943726,61,41,61.0,0,,34,31,8,91.17647058823529,8.735294117647058
+12-009-outage,12,9,outage,48,Sequential,REJECTED,False,0.316333,,,,,"J04.move: waited 42s after J04.cut, limit 7s",,,,,
+12-009-outage,12,9,outage,48,Greedy,FEASIBLE,True,1.017852,67,50,,,,38,32,4,84.21052631578948,5.184210526315789
+12-009-outage,12,9,outage,48,MILP,FEASIBLE,True,1043.976948,70,53,52.0,25.714286,,38,38,5,100.0,11.394736842105264
+12-009-outage,12,9,outage,48,CP-SAT,OPTIMAL,True,24.299236,60,43,60.0,0,,38,35,5,92.10526315789474,9.236842105263158
+12-009-rush,12,9,rush,52,Sequential,REJECTED,False,0.453864,,,,,"R01.check: deadline 44s missed by 139s | J05.move: waited 34s after J05.cut, limit 8s",,,,,
+12-009-rush,12,9,rush,52,Greedy,REJECTED,False,7.281523,,,,,R01.check: deadline 44s missed by 8s,,,,,
+12-009-rush,12,9,rush,52,MILP,FEASIBLE,True,1087.903153,68,50,58.0,14.705882,,35,33,4,94.28571428571429,9.8
+12-009-rush,12,9,rush,52,CP-SAT,OPTIMAL,True,61.860099,66,48,66.0,0,,35,32,8,91.42857142857143,9.771428571428572
+12-010-base,12,10,base,48,Sequential,FEASIBLE,True,0.725419,209,209,,,,,,,,
+12-010-base,12,10,base,48,Greedy,REJECTED,False,8.529974,,,,,"J06.move: waited 8s after J06.cut, limit 4s | J10.move: waited 9s after J10.cut, limit 4s",,,,,
+12-010-base,12,10,base,48,MILP,FEASIBLE,True,1068.731392,87,87,46.0,47.126437,,,,,,
+12-010-base,12,10,base,48,CP-SAT,OPTIMAL,True,52.417341,61,61,61.0,0,,,,,,
+12-010-delay,12,10,delay,48,Sequential,FEASIBLE,True,0.210141,216,135,,,,30,30,0,100.0,7.0
+12-010-delay,12,10,delay,48,Greedy,FEASIBLE,True,0.877099,128,47,,,,30,29,4,96.66666666666667,47.3
+12-010-delay,12,10,delay,48,MILP,FEASIBLE,True,1032.085539,125,44,114.0,8.8,,30,30,6,100.0,47.2
+12-010-delay,12,10,delay,48,CP-SAT,OPTIMAL,True,15.958135,123,42,123.0,0,,30,30,9,100.0,47.9
+12-010-outage,12,10,outage,48,Sequential,REJECTED,False,0.259234,,,,,"J05.move: waited 12s after J05.cut, limit 6s",,,,,
+12-010-outage,12,10,outage,48,Greedy,FEASIBLE,True,0.705845,133,47,,,,30,29,6,96.66666666666667,42.833333333333336
+12-010-outage,12,10,outage,48,MILP,FEASIBLE,True,1033.451152,135,49,113.0,16.296296,,30,30,6,100.0,45.36666666666667
+12-010-outage,12,10,outage,48,CP-SAT,OPTIMAL,True,249.893662,128,42,128.0,0,,30,30,8,100.0,41.233333333333334
+12-010-rush,12,10,rush,52,Sequential,REJECTED,False,0.407263,,,,,R01.check: deadline 107s missed by 122s,,,,,
+12-010-rush,12,10,rush,52,Greedy,FEASIBLE,True,1.177094,132,49,,,,30,30,5,100.0,44.36666666666667
+12-010-rush,12,10,rush,52,MILP,FEASIBLE,True,1033.230512,128,45,117.0,8.59375,,30,30,7,100.0,44.6
+12-010-rush,12,10,rush,52,CP-SAT,OPTIMAL,True,28.402587,127,44,127.0,0,,30,30,7,100.0,44.1
+12-011-base,12,11,base,48,Sequential,FEASIBLE,True,0.225924,214,214,,,,,,,,
+12-011-base,12,11,base,48,Greedy,FEASIBLE,True,1.336746,66,66,,,,,,,,
+12-011-base,12,11,base,48,MILP,FEASIBLE,True,1062.461709,73,73,49.0,32.876712,,,,,,
+12-011-base,12,11,base,48,CP-SAT,OPTIMAL,True,37.78219,66,66,66.0,0,,,,,,
+12-011-delay,12,11,delay,48,Sequential,REJECTED,False,0.290906,,,,,"J02.move: waited 18s after J02.cut, limit 8s | J03.move: waited 10s after J03.cut, limit 7s",,,,,
+12-011-delay,12,11,delay,48,Greedy,FEASIBLE,True,1.142994,71,55,,,,37,20,2,54.054054054054056,5.1891891891891895
+12-011-delay,12,11,delay,48,MILP,FEASIBLE,True,1036.611015,70,54,57.0,18.571429,,37,31,2,83.78378378378379,7.27027027027027
+12-011-delay,12,11,delay,48,CP-SAT,OPTIMAL,True,39.014985,68,52,68.0,0,,37,29,9,78.37837837837837,6.621621621621622
+12-011-outage,12,11,outage,48,Sequential,REJECTED,False,0.244292,,,,,"J02.move: waited 20s after J02.cut, limit 8s | J03.move: waited 25s after J03.cut, limit 7s",,,,,
+12-011-outage,12,11,outage,48,Greedy,REJECTED,False,1.075346,,,,,"J02.move: waited 21s after J02.cut, limit 8s",,,,,
+12-011-outage,12,11,outage,48,MILP,INFEASIBLE,False,32.882857,,,,,,,,,,
+12-011-outage,12,11,outage,48,CP-SAT,INFEASIBLE,False,6.765223,,,,,,,,,,
+12-011-rush,12,11,rush,52,Sequential,REJECTED,False,0.272361,,,,,"R01.check: deadline 35s missed by 146s | J03.move: waited 12s after J03.cut, limit 7s | J04.move: waited 11s after J04.cut, limit 8s",,,,,
+12-011-rush,12,11,rush,52,Greedy,REJECTED,False,1.996513,,,,,R01.check: deadline 35s missed by 7s,,,,,
+12-011-rush,12,11,rush,52,MILP,FEASIBLE,True,1037.00571,67,48,54.0,19.402985,,31,27,4,87.09677419354838,5.903225806451613
+12-011-rush,12,11,rush,52,CP-SAT,OPTIMAL,True,15.043622,66,47,66.0,0,,31,28,8,90.3225806451613,7.161290322580645

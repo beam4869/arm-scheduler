@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="426" viewBox="0 0 1100 426" role="img">
+<title>Dual-arm schedule after the outage, with machine and time changes minimized</title>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="0" y="0" width="1100" height="426" rx="15" fill="#f5f9f8"/>
+<rect x="0" y="0" width="1100" height="79" rx="15" fill="#112f36"/>
+<rect x="0" y="46" width="1100" height="33" rx="0" fill="#112f36"/>
+<text x="30" y="31" fill="#84eed5" font-size="14" font-weight="700" text-anchor="start">DUAL-ARM WORKCELL    /    RECOVERY</text>
+<text x="30" y="60" fill="#ffffff" font-size="21" font-weight="700" text-anchor="start">Arm A unavailable from 14 to 26 s</text>
+<text x="766" y="31" fill="#a3cece" font-size="13" font-weight="700" text-anchor="start">FINISH</text>
+<text x="766" y="60" fill="white" font-size="24" font-weight="700" text-anchor="start">46 s</text>
+<text x="905" y="31" fill="#a3cece" font-size="13" font-weight="700" text-anchor="start">TASKS CHANGED</text>
+<text x="905" y="60" fill="white" font-size="24" font-weight="700" text-anchor="start">21 → 12</text>
+<text x="30" y="110" fill="#4e6873" font-size="14" font-weight="500" text-anchor="start">Time (s)</text>
+<text x="127.0" y="110" fill="#4e6873" font-size="14" font-weight="500" text-anchor="middle">0</text>
+<rect x="127.0" y="118" width="1" height="244" rx="0" fill="#d6e4e3"/>
+<text x="220.0" y="110" fill="#4e6873" font-size="14" font-weight="500" text-anchor="middle">5</text>
+<rect x="220.0" y="118" width="1" height="244" rx="0" fill="#d6e4e3"/>
+<text x="313.0" y="110" fill="#4e6873" font-size="14" font-weight="500" text-anchor="middle">10</text>
+<rect x="313.0" y="118" width="1" height="244" rx="0" fill="#d6e4e3"/>
+<text x="406.0" y="110" fill="#4e6873" font-size="14" font-weight="500" text-anchor="middle">15</text>
+<rect x="406.0" y="118" width="1" height="244" rx="0" fill="#d6e4e3"/>
+<text x="499.0" y="110" fill="#4e6873" font-size="14" font-weight="500" text-anchor="middle">20</text>
+<rect x="499.0" y="118" width="1" height="244" rx="0" fill="#d6e4e3"/>
+<text x="592.0" y="110" fill="#4e6873" font-size="14" font-weight="500" text-anchor="middle">25</text>
+<rect x="592.0" y="118" width="1" height="244" rx="0" fill="#d6e4e3"/>
+<text x="685.0" y="110" fill="#4e6873" font-size="14" font-weight="500" text-anchor="middle">30</text>
+<rect x="685.0" y="118" width="1" height="244" rx="0" fill="#d6e4e3"/>
+<text x="778.0" y="110" fill="#4e6873" font-size="14" font-weight="500" text-anchor="middle">35</text>
+<rect x="778.0" y="118" width="1" height="244" rx="0" fill="#d6e4e3"/>
+<text x="871.0" y="110" fill="#4e6873" font-size="14" font-weight="500" text-anchor="middle">40</text>
+<rect x="871.0" y="118" width="1" height="244" rx="0" fill="#d6e4e3"/>
+<text x="964.0000000000001" y="110" fill="#4e6873" font-size="14" font-weight="500" text-anchor="middle">45</text>
+<rect x="964.0000000000001" y="118" width="1" height="244" rx="0" fill="#d6e4e3"/>
+<text x="1057.0" y="110" fill="#4e6873" font-size="14" font-weight="500" text-anchor="middle">50</text>
+<rect x="1057.0" y="118" width="1" height="244" rx="0" fill="#d6e4e3"/>
+<rect x="386.40000000000003" y="118" width="2" height="246" rx="0" fill="#e27036"/>
+<text x="30" y="144" fill="#15363e" font-size="16" font-weight="700" text-anchor="start">Arm A</text>
+<rect x="127.0" y="158" width="930" height="1" rx="0" fill="#dce8e6"/>
+<rect x="388.40000000000003" y="124" width="221.2" height="28" rx="4" fill="#ffdcc9"/>
+<text x="499.0" y="143" fill="#913a17" font-size="14" font-weight="700" text-anchor="middle">Outage</text>
+<rect x="128.0" y="124" width="72.4" height="28" rx="4" fill="#d9e3e7"/>
+<text x="164.2" y="143" fill="#405761" font-size="13" font-weight="700" text-anchor="middle">J01</text>
+<rect x="686.0" y="124" width="72.40000000000009" height="28" rx="4" fill="#356096"/>
+<text x="722.2" y="143" fill="white" font-size="13" font-weight="700" text-anchor="middle">J03</text>
+<rect x="314.0" y="124" width="72.40000000000003" height="28" rx="4" fill="#d9e3e7"/>
+<text x="350.20000000000005" y="143" fill="#405761" font-size="13" font-weight="700" text-anchor="middle">J04</text>
+<rect x="611.6" y="124" width="72.39999999999998" height="28" rx="4" fill="#356096"/>
+<text x="647.8" y="143" fill="white" font-size="13" font-weight="700" text-anchor="middle">J05</text>
+<rect x="834.8000000000001" y="124" width="72.39999999999998" height="28" rx="4" fill="#b5ebdc"/>
+<text x="871.0" y="143" fill="#035b4d" font-size="13" font-weight="700" text-anchor="middle">J05</text>
+<rect x="221.0" y="124" width="72.39999999999998" height="28" rx="4" fill="#d9e3e7"/>
+<text x="257.2" y="143" fill="#405761" font-size="13" font-weight="700" text-anchor="middle">J06</text>
+<rect x="760.4000000000001" y="124" width="72.39999999999998" height="28" rx="4" fill="#b5ebdc"/>
+<text x="796.6000000000001" y="143" fill="#035b4d" font-size="13" font-weight="700" text-anchor="middle">J08</text>
+<text x="30" y="185" fill="#15363e" font-size="16" font-weight="700" text-anchor="start">Arm B</text>
+<rect x="127.0" y="199" width="930" height="1" rx="0" fill="#dce8e6"/>
+<rect x="462.8" y="165" width="35.19999999999999" height="28" rx="4" fill="#356096"/>
+<text x="480.4" y="184" fill="white" font-size="13" font-weight="700" text-anchor="middle">J01</text>
+<rect x="314.0" y="165" width="53.80000000000001" height="28" rx="4" fill="#d9e3e7"/>
+<text x="340.9" y="184" fill="#405761" font-size="13" font-weight="700" text-anchor="middle">J02</text>
+<rect x="909.2" y="165" width="35.200000000000045" height="28" rx="4" fill="#b5ebdc"/>
+<text x="926.8000000000001" y="184" fill="#035b4d" font-size="13" font-weight="700" text-anchor="middle">J02</text>
+<rect x="239.60000000000002" y="165" width="35.19999999999999" height="28" rx="4" fill="#d9e3e7"/>
+<text x="257.20000000000005" y="184" fill="#405761" font-size="13" font-weight="700" text-anchor="middle">J03</text>
+<rect x="630.2" y="165" width="35.200000000000045" height="28" rx="4" fill="#b5ebdc"/>
+<text x="647.8000000000001" y="184" fill="#035b4d" font-size="13" font-weight="700" text-anchor="middle">J04</text>
+<rect x="407.0" y="165" width="53.80000000000001" height="28" rx="4" fill="#356096"/>
+<text x="433.9" y="184" fill="white" font-size="13" font-weight="700" text-anchor="middle">J06</text>
+<rect x="146.6" y="165" width="53.80000000000001" height="28" rx="4" fill="#d9e3e7"/>
+<text x="173.5" y="184" fill="#405761" font-size="13" font-weight="700" text-anchor="middle">J07</text>
+<rect x="518.6" y="165" width="72.39999999999998" height="28" rx="4" fill="#356096"/>
+<text x="554.8" y="184" fill="white" font-size="13" font-weight="700" text-anchor="middle">J07</text>
+<rect x="369.8" y="165" width="35.19999999999999" height="28" rx="4" fill="#d9e3e7"/>
+<text x="387.4" y="184" fill="#405761" font-size="13" font-weight="700" text-anchor="middle">J08</text>
+<text x="30" y="226" fill="#15363e" font-size="16" font-weight="700" text-anchor="start">Mill 1</text>
+<rect x="127.0" y="240" width="930" height="1" rx="0" fill="#dce8e6"/>
+<rect x="202.4" y="206" width="184.00000000000003" height="28" rx="4" fill="#d9e3e7"/>
+<text x="294.40000000000003" y="225" fill="#405761" font-size="13" font-weight="700" text-anchor="middle">J01</text>
+<rect x="518.6" y="206" width="165.39999999999998" height="28" rx="4" fill="#356096"/>
+<text x="601.3" y="225" fill="white" font-size="13" font-weight="700" text-anchor="middle">J03</text>
+<rect x="686.0" y="206" width="109.60000000000002" height="28" rx="4" fill="#b5ebdc"/>
+<text x="740.8" y="225" fill="#035b4d" font-size="13" font-weight="700" text-anchor="middle">J05</text>
+<rect x="388.40000000000003" y="206" width="128.2" height="28" rx="4" fill="#356096"/>
+<text x="452.5" y="225" fill="white" font-size="13" font-weight="700" text-anchor="middle">J07</text>
+<text x="30" y="267" fill="#15363e" font-size="16" font-weight="700" text-anchor="start">Mill 2</text>
+<rect x="127.0" y="281" width="930" height="1" rx="0" fill="#dce8e6"/>
+<rect x="760.4000000000001" y="247" width="109.59999999999991" height="28" rx="4" fill="#b5ebdc"/>
+<text x="815.2" y="266" fill="#035b4d" font-size="13" font-weight="700" text-anchor="middle">J02</text>
+<rect x="407.0" y="247" width="184.0" height="28" rx="4" fill="#b5ebdc"/>
+<text x="499.0" y="266" fill="#035b4d" font-size="13" font-weight="700" text-anchor="middle">J04</text>
+<rect x="295.4" y="247" width="109.60000000000002" height="28" rx="4" fill="#d9e3e7"/>
+<text x="350.2" y="266" fill="#405761" font-size="13" font-weight="700" text-anchor="middle">J06</text>
+<rect x="593.0" y="247" width="165.4000000000001" height="28" rx="4" fill="#b5ebdc"/>
+<text x="675.7" y="266" fill="#035b4d" font-size="13" font-weight="700" text-anchor="middle">J08</text>
+<text x="30" y="308" fill="#15363e" font-size="16" font-weight="700" text-anchor="start">Gauge</text>
+<rect x="127.0" y="322" width="930" height="1" rx="0" fill="#dce8e6"/>
+<rect x="555.8" y="288" width="35.200000000000045" height="28" rx="4" fill="#356096"/>
+<text x="573.4" y="307" fill="white" font-size="13" font-weight="700" text-anchor="middle">J01</text>
+<rect x="946.4000000000001" y="288" width="35.19999999999993" height="28" rx="4" fill="#b5ebdc"/>
+<text x="964.0" y="307" fill="#035b4d" font-size="13" font-weight="700" text-anchor="middle">J02</text>
+<rect x="760.4000000000001" y="288" width="91.0" height="28" rx="4" fill="#356096"/>
+<text x="805.9000000000001" y="307" fill="white" font-size="13" font-weight="700" text-anchor="middle">J03</text>
+<rect x="667.4000000000001" y="288" width="72.39999999999998" height="28" rx="4" fill="#356096"/>
+<text x="703.6000000000001" y="307" fill="white" font-size="13" font-weight="700" text-anchor="middle">J04</text>
+<rect x="909.2" y="288" width="35.200000000000045" height="28" rx="4" fill="#b5ebdc"/>
+<text x="926.8000000000001" y="307" fill="#035b4d" font-size="13" font-weight="700" text-anchor="middle">J05</text>
+<rect x="481.40000000000003" y="288" width="72.39999999999992" height="28" rx="4" fill="#b5ebdc"/>
+<text x="517.6" y="307" fill="#035b4d" font-size="13" font-weight="700" text-anchor="middle">J06</text>
+<rect x="593.0" y="288" width="35.200000000000045" height="28" rx="4" fill="#356096"/>
+<text x="610.6" y="307" fill="white" font-size="13" font-weight="700" text-anchor="middle">J07</text>
+<rect x="853.4000000000001" y="288" width="35.19999999999993" height="28" rx="4" fill="#356096"/>
+<text x="871.0" y="307" fill="white" font-size="13" font-weight="700" text-anchor="middle">J08</text>
+<text x="30" y="349" fill="#15363e" font-size="16" font-weight="700" text-anchor="start">Aisle</text>
+<rect x="127.0" y="363" width="930" height="1" rx="0" fill="#dce8e6"/>
+<rect x="462.8" y="329" width="35.19999999999999" height="28" rx="4" fill="#356096"/>
+<text x="480.4" y="348" fill="white" font-size="13" font-weight="700" text-anchor="middle">J01</text>
+<rect x="909.2" y="329" width="35.200000000000045" height="28" rx="4" fill="#b5ebdc"/>
+<text x="926.8000000000001" y="348" fill="#035b4d" font-size="13" font-weight="700" text-anchor="middle">J02</text>
+<rect x="686.0" y="329" width="72.40000000000009" height="28" rx="4" fill="#356096"/>
+<text x="722.2" y="348" fill="white" font-size="13" font-weight="700" text-anchor="middle">J03</text>
+<rect x="630.2" y="329" width="35.200000000000045" height="28" rx="4" fill="#b5ebdc"/>
+<text x="647.8000000000001" y="348" fill="#035b4d" font-size="13" font-weight="700" text-anchor="middle">J04</text>
+<rect x="834.8000000000001" y="329" width="72.39999999999998" height="28" rx="4" fill="#b5ebdc"/>
+<text x="871.0" y="348" fill="#035b4d" font-size="13" font-weight="700" text-anchor="middle">J05</text>
+<rect x="407.0" y="329" width="53.80000000000001" height="28" rx="4" fill="#356096"/>
+<text x="433.9" y="348" fill="white" font-size="13" font-weight="700" text-anchor="middle">J06</text>
+<rect x="518.6" y="329" width="72.39999999999998" height="28" rx="4" fill="#356096"/>
+<text x="554.8" y="348" fill="white" font-size="13" font-weight="700" text-anchor="middle">J07</text>
+<rect x="760.4000000000001" y="329" width="72.39999999999998" height="28" rx="4" fill="#b5ebdc"/>
+<text x="796.6000000000001" y="348" fill="#035b4d" font-size="13" font-weight="700" text-anchor="middle">J08</text>
+<rect x="30" y="387" width="15" height="15" rx="3" fill="#d9e3e7"/>
+<text x="53" y="400" fill="#15363e" font-size="14" font-weight="500" text-anchor="start">Already started</text>
+<rect x="217" y="387" width="15" height="15" rx="3" fill="#b5ebdc"/>
+<text x="240" y="400" fill="#15363e" font-size="14" font-weight="500" text-anchor="start">Unchanged</text>
+<rect x="404" y="387" width="15" height="15" rx="3" fill="#356096"/>
+<text x="427" y="400" fill="#15363e" font-size="14" font-weight="500" text-anchor="start">New start or machine</text>
+<text x="1057" y="400" fill="#4e6873" font-size="14" font-weight="500" text-anchor="end">08-010-outage   /   CP-SAT second pass</text>
+</g></svg>

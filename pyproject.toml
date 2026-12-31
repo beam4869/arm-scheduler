@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arm-scheduler"
+version = "1.0.0"
+description = "Auditable scheduling and incident recovery in a simulated dual-arm workcell"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["ortools==9.15.6755"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "ruff>=0.11,<1"]
+
+[project.scripts]
+arm-scheduler = "planner.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["planner*"]
+
+[tool.setuptools.package-data]
+planner = ["assets/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
